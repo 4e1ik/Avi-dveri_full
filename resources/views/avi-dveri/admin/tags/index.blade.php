@@ -29,6 +29,7 @@
                                 <th>Название</th>
                                 <th>Slug</th>
                                 <th>Товаров</th>
+                                <th>Страница</th>
                                 <th style="width: 320px;">Действия</th>
                             </tr>
                             </thead>
@@ -39,6 +40,7 @@
                                     <td>{{ $tag->name }}</td>
                                     <td>{{ $tag->slug }}</td>
                                     <td>{{ $tag->products_count }}</td>
+                                    <td>{{ $tag->has_page ? 'Да' : 'Нет' }}</td>
                                     <td>
                                         <div class="admin-tags-actions">
                                             <form action="{{ route('admin_tags.toggle_visibility', $tag) }}" method="post">
@@ -63,7 +65,7 @@
                                 </tr>
                             @empty
                                 <tr>
-                                    <td colspan="5">Тегов пока нет.</td>
+                                    <td colspan="6">Тегов пока нет.</td>
                                 </tr>
                             @endforelse
                             </tbody>

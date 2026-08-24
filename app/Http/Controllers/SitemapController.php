@@ -67,6 +67,15 @@ class SitemapController extends Controller
             'priority' => '0.7'
         ];
 
+        foreach (app(\App\Repositories\TagPageRepository::class)->catalogTags() as $tag) {
+            $urls[] = [
+                'loc' => URL::to(route('tags.show', $tag)),
+                'lastmod' => Carbon::now()->toAtomString(),
+                'changefreq' => 'weekly',
+                'priority' => '0.6'
+            ];
+        }
+
         //Фурнитура
         $urls[] = [
             'loc' => URL::to(route('fittings')),

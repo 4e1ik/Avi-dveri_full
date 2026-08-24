@@ -8,7 +8,7 @@ use Illuminate\Database\Seeder;
 
 class TagSeeder extends Seeder
 {
-    private array $names = [
+    public const NAMES = [
         'Металюр',
         'Магнабел',
         'Гарда',
@@ -44,7 +44,7 @@ class TagSeeder extends Seeder
     {
         $slugger = app(SlugGenerateHelper::class);
 
-        foreach ($this->names as $name) {
+        foreach (self::NAMES as $name) {
             $slug = $slugger->slug($name);
             if (in_array($slug, Tag::RESERVED_SLUGS, true)) {
                 $slug .= '-tag';

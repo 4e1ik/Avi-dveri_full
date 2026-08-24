@@ -138,6 +138,8 @@ Route::middleware('auth')->where([])->prefix('admin')->group(function () {
             Route::get('/', [MetaTagsProductController::class, 'products'])->name('products');
             Route::get('/template/edit', [MetaTagsProductController::class, 'editProductTemplate'])->name('product_template_edit');
             Route::put('/template/{metaTemplateProduct}/update', [MetaTagsProductController::class, 'updateProductTemplate'])->name('product_template_update');
+            Route::get('/tags/edit', [MetaTagsProductController::class, 'editTagTemplate'])->name('tag_template_edit');
+            Route::put('/tags/{metaTemplateProduct}/update', [MetaTagsProductController::class, 'updateTagTemplate'])->name('tag_template_update');
         });
         Route::prefix('pages')->group(function () {
             Route::get('/', [MetaTagsPageController::class, 'pages'])->name('pages');

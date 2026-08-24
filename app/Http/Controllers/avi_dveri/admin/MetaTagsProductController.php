@@ -8,7 +8,9 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\MetaTemplateProductRequest;
 use App\Models\MetaTemplateProduct;
 use App\Repositories\MetaTagsProductRepository;
+use App\Repositories\TagPageRepository;
 use App\Services\MetaTagsProductService;
+use App\Services\TagPageService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -18,6 +20,8 @@ class MetaTagsProductController extends Controller
     public function __construct(
         public MetaTagsProductService $metaTagsProductService,
         public MetaTagsProductRepository $metaTagsProductRepository,
+        public TagPageRepository $tagPageRepository,
+        public TagPageService $tagPageService,
     ){}
 
     private const FITTINGS = [
@@ -51,6 +55,38 @@ class MetaTagsProductController extends Controller
         $entrance = self::ENTRANCE;
         $interior = self::INTERIOR;
         return view('avi-dveri.admin.meta.products.products', compact('fittings', 'entrance', 'interior'));
+    }
+
+    public function editTagTemplate(): View
+    {
+        $metaTemplateProduct = $this->tagPageRepository->tagMetaTemplate();
+        $title = 'Теги';
+        $formAction = route('admin_meta_tag_template_update', ['metaTemplateProduct' => $metaTemplateProduct]);
+        $placeholderHint = 'В шаблонах можно использовать переменную <code>{name}</code> — подставится название тега.';
+
+        return view('avi-dveri.admin.meta.products.product_edit', compact(
+            'metaTemplateProduct',
+            'title',
+            'formAction',
+            'placeholderHint',
+        ));
+    }
+
+    public function updateTagTemplate(
+        MetaTemplateProductRequest $request,
+        MetaTemplateProduct $metaTemplateProduct,
+    ): RedirectResponse {
+        if ($metaTemplateProduct->productType !== 'tag') {
+            abort(404);
+        }
+
+        $this->tagPageService->applyMetaTemplate(
+            $metaTemplateProduct,
+            $request->input('titleTemplate') ?? '',
+            $request->input('descriptionTemplate') ?? '',
+        );
+
+        return redirect()->route('admin_meta_products')->with('success', 'Шаблон сохранён!');
     }
 
     public function editProductTemplate(Request $request): View|RedirectResponse

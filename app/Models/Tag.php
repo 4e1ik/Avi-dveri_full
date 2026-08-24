@@ -51,10 +51,6 @@ class Tag extends Model
 
     public static function forCatalogDisplay()
     {
-        return static::query()
-            ->visible()
-            ->withAssignedActiveProducts()
-            ->orderBy('name')
-            ->get();
+        return app(\App\Repositories\TagPageRepository::class)->catalogTags();
     }
 }
