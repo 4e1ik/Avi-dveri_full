@@ -306,7 +306,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             })
             .catch(function (error) {
-                console.error('Ошибка:', error);
                 var errorDiv = document.createElement('div');
                 errorDiv.className = 'text-danger';
                 errorDiv.style.cssText = 'text-align: center; padding: 10px; margin: 10px 0; font-size: 16px; color: red;';

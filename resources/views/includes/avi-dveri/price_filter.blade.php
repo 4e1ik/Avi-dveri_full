@@ -71,7 +71,6 @@
 
             const html = await res.text();
             if (!res.ok) {
-                console.error('Fetch failed', res.status, html);
                 return;
             }
 

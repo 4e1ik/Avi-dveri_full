@@ -1,12 +1,10 @@
 document.addEventListener('DOMContentLoaded', function () {
-    console.log('✅ Скрипт фильтра загружен');
 
     const filterForm = document.getElementById('filter-form');
     const productsContainer = document.getElementById('products');
     const paginationContainer = document.getElementById('pagination-container');
 
     if (!filterForm || !productsContainer) {
-        console.error('❌ Критические элементы не найдены!');
         return;
     }
 
@@ -48,7 +46,6 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         isFilterApplied = hasFilters;
-        console.log('🔍 Активные фильтры:', isFilterApplied);
     }
     checkActiveFilters();
 
@@ -94,19 +91,15 @@ document.addEventListener('DOMContentLoaded', function () {
         const toStr = String(to).padStart(2, '0');
 
         countElement.textContent = `Показано ${fromStr}-${toStr} из ${total} результатов`;
-        console.log('📊 Обновлен счетчик:', `Показано ${fromStr}-${toStr} из ${total} результатов`);
     }
 
     function applyFilters() {
         if (isLoading) {
-            console.log('⏳ Уже выполняется запрос');
             return;
         }
 
-        console.log('🔄 Применение фильтров, страница:', currentPage);
         isLoading = true;
         const params = getFilterParams();
-        console.log('📤 Параметры запроса:', params);
 
         productsContainer.style.opacity = '0.5';
         productsContainer.style.pointerEvents = 'none';
@@ -167,7 +160,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             })
             .catch(error => {
-                console.error('❌ Ошибка запроса:', error);
                 showError('Ошибка при загрузке товаров');
             })
             .finally(() => {
@@ -373,9 +365,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function initPaginationHandlers() {
-        console.log('🔗 Инициализация обработчиков пагинации');
         const links = document.querySelectorAll('.pagination a[data-page]');
-        console.log('📄 Найдено ссылок:', links.length);
 
         links.forEach(link => {
             link.removeEventListener('click', handlePaginationClick);
@@ -386,7 +376,6 @@ document.addEventListener('DOMContentLoaded', function () {
     function handlePaginationClick(e) {
         e.preventDefault();
         const page = parseInt(this.getAttribute('data-page'));
-        console.log('🔗 Клик по пагинации, страница:', page);
 
         if (page) {
             currentPage = page;
@@ -419,7 +408,6 @@ document.addEventListener('DOMContentLoaded', function () {
     // Обработчик изменения фильтров
     filterForm.addEventListener('change', function (e) {
         if (e.target.matches('input[type="checkbox"], input[type="radio"]')) {
-            console.log('🔄 Изменен фильтр:', e.target.name, '=', e.target.value);
             clearTimeout(timeoutId);
             timeoutId = setTimeout(function () {
                 currentPage = 1;
@@ -433,7 +421,6 @@ document.addEventListener('DOMContentLoaded', function () {
     setTimeout(function () {
         initDynamicButtons();
         initPaginationHandlers();
-        console.log('✅ Инициализация завершена');
     }, 100);
 
     // MutationObserver

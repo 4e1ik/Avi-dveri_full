@@ -23,12 +23,10 @@ document.addEventListener('DOMContentLoaded', function () {
     function getConsent() {
         let consent = getCookie('cookie_consent');
         if (consent) {
-            console.log('Согласие из cookie:', consent);
             return consent;
         }
         consent = localStorage.getItem('cookie_consent');
         if (consent) {
-            console.log('Согласие из localStorage:', consent);
             setCookie('cookie_consent', consent, 365);
             return consent;
         }
@@ -39,7 +37,6 @@ document.addEventListener('DOMContentLoaded', function () {
     function setConsent(value) {
         setCookie('cookie_consent', value, 365);
         localStorage.setItem('cookie_consent', value);
-        console.log('Сохранено согласие:', value);
     }
 
     // ---------- Показать / скрыть окно ----------
@@ -74,6 +71,4 @@ document.addEventListener('DOMContentLoaded', function () {
         setConsent('rejected');
         hidePopup();
     });
-
-    console.log('Все cookie:', document.cookie);
 });

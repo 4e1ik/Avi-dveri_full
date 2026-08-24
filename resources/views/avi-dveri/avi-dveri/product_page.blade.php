@@ -540,7 +540,6 @@
             link.style.cursor = 'default';
             link.addEventListener('click', function(event) {
                 event.preventDefault(); // Останавливаем стандартное поведение
-                console.log(`Клик по ссылке: ${this.textContent}`);
             });
         });
     </script>
