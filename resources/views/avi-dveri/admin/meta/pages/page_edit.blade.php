@@ -13,7 +13,7 @@
                 <div class="panel">
                     <div class="panel-body">
                         @include('avi-dveri.admin.partials.form_alerts')
-                        <form action="{{ $formAction }}" method="post">
+                        <form action="{{ route('admin_meta_page_template_update') }}" method="post">
                             @csrf
                             @method('PUT')
                             <input type="hidden" name="slug" value="{{ $metaTag->slug }}">
@@ -33,7 +33,7 @@
                             </div>
                             <div class="admin-form-actions">
                                 <button type="submit" class="btn btn-outline btn-success">Сохранить</button>
-                                <a href="{{ $backUrl }}" class="btn btn-outline btn-default">{{ $backLabel }}</a>
+                                <a href="{{ route('admin_meta_pages') }}" class="btn btn-outline btn-default">Назад к страницам</a>
                             </div>
                         </form>
                     </div>

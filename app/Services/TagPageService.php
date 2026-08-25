@@ -2,13 +2,10 @@
 
 namespace App\Services;
 
-use App\Models\MetaTag;
-use App\Models\MetaTemplateProduct;
 use App\Models\Tag;
 use App\Repositories\TagPageRepository;
 use App\Support\TagPages;
 use App\Traits\MetaTagPaginateTrait;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\URL;
 use Illuminate\View\View;
@@ -96,29 +93,6 @@ class TagPageService
         }
 
         return compact('created', 'skipped');
-    }
-
-    public function applyMetaTemplate(
-        MetaTemplateProduct $template,
-        string $titleTemplate,
-        string $descriptionTemplate,
-    ): void {
-        DB::transaction(function () use ($template, $titleTemplate, $descriptionTemplate) {
-            $template->update([
-                'titleTemplate' => $titleTemplate,
-                'descriptionTemplate' => $descriptionTemplate,
-            ]);
-
-            foreach ($this->tagPageRepository->tagsWithPages() as $tag) {
-                MetaTag::query()->updateOrCreate(
-                    ['slug' => $tag->slug],
-                    [
-                        'meta_title' => str_replace(['{name}', '{title}'], $tag->name, $titleTemplate),
-                        'meta_description' => str_replace(['{name}', '{title}'], $tag->name, $descriptionTemplate),
-                    ]
-                );
-            }
-        });
     }
 
     private function bladeContents(string $name): string

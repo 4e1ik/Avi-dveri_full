@@ -13,14 +13,14 @@
                 <div class="panel">
                     <div class="panel-body">
                         @include('avi-dveri.admin.partials.form_alerts')
-                        <form action="{{ $formAction ?? route('admin_meta_product_template_update', ['metaTemplateProduct' => $metaTemplateProduct]) }}" method="post">
+                        <form action="{{ route('admin_meta_product_template_update', ['metaTemplateProduct' => $metaTemplateProduct]) }}" method="post">
                             @csrf
                             @method('PUT')
                             <input type="hidden" name="productType" value="{{ $metaTemplateProduct->productType }}">
                             <input type="hidden" name="type" value="{{ $metaTemplateProduct->type ?? '' }}">
                             <input type="hidden" name="function" value="{{ $metaTemplateProduct->function ?? '' }}">
                             <input type="hidden" name="material" value="{{ $metaTemplateProduct->material ?? '' }}">
-                            <p class="text-muted small">{!! $placeholderHint ?? 'В шаблонах можно использовать переменную <code>{title}</code> — подставится название товара.' !!}</p>
+                            <p class="text-muted small">В шаблонах можно использовать переменную <code>{title}</code> — подставится название товара.</p>
                             <div class="form-group">
                                 <label for="titleTemplate">Шаблон заголовка (titleTemplate)</label>
                                 <input type="text" class="form-control" id="titleTemplate" name="titleTemplate" value="{{ old('titleTemplate', $metaTemplateProduct->titleTemplate ?? '') }}" maxlength="255">

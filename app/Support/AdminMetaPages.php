@@ -2,6 +2,8 @@
 
 namespace App\Support;
 
+use App\Models\Tag;
+
 final class AdminMetaPages
 {
     public const PAGES = [
@@ -36,8 +38,23 @@ final class AdminMetaPages
         'premium' => 'Фурнитура. Премиум',
     ];
 
+    public static function allPages(): array
+    {
+        $pages = self::PAGES;
+
+        $tags = Tag::query()->orderBy('name')->get(['name', 'slug']);
+        foreach ($tags as $tag) {
+            if (!TagPages::hasPage($tag->slug) || isset($pages[$tag->slug])) {
+                continue;
+            }
+            $pages[$tag->slug] = $tag->name;
+        }
+
+        return $pages;
+    }
+
     public static function slugs(): array
     {
-        return array_keys(self::PAGES);
+        return array_keys(self::allPages());
     }
 }

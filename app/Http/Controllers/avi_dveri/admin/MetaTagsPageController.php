@@ -14,13 +14,13 @@ class MetaTagsPageController extends Controller
 {
     public function pages(): View
     {
-        $pages = AdminMetaPages::PAGES;
+        $pages = AdminMetaPages::allPages();
         return view('avi-dveri.admin.meta.pages.pages', compact('pages'));
     }
 
     public function editPageTemplate(Request $request): View|RedirectResponse
     {
-        $pages = AdminMetaPages::PAGES;
+        $pages = AdminMetaPages::allPages();
         $slug = $request->input('slug');
         if ($slug === null || !isset($pages[$slug])) {
             abort(404, 'Неизвестная страница');
@@ -34,15 +34,12 @@ class MetaTagsPageController extends Controller
             ]);
         }
         $title = $pages[$slug];
-        $formAction = route('admin_meta_page_template_update');
-        $backUrl = route('admin_meta_pages');
-        $backLabel = 'Назад к страницам';
-        return view('avi-dveri.admin.meta.pages.page_edit', compact('metaTag', 'title', 'formAction', 'backUrl', 'backLabel'));
+        return view('avi-dveri.admin.meta.pages.page_edit', compact('metaTag', 'title'));
     }
 
     public function updatePageTemplate(MetaPageRequest $request): RedirectResponse
     {
-        $pages = AdminMetaPages::PAGES;
+        $pages = AdminMetaPages::allPages();
         $slug = $request->input('slug');
         if ($slug === null || !isset($pages[$slug])) {
             return redirect()->route('admin_meta_pages')->with('false', 'Неизвестная страница.');

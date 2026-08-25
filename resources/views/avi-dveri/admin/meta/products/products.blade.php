@@ -101,28 +101,6 @@
                         </table>
                     </div>
                 </div>
-
-                <div class="panel">
-                    <div class="panel-heading"><h3>Теги</h3></div>
-                    <div class="panel-body">
-                        <table class="table table-striped table-bordered">
-                            <thead>
-                            <tr>
-                                <th>Тип</th>
-                                <th></th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Страницы тегов</td>
-                                    <td>
-                                        <a href="{{ route('admin_meta_tag_template_edit') }}" class="btn btn-outline btn-primary btn-sm">Редактировать шаблон</a>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
             </div>
         </div>
     </div>
