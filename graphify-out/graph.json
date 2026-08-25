@@ -195,19 +195,6 @@
       "norm_label": "metatag"
     },
     {
-      "label": "ManufacturerRepository",
-      "file_type": "code",
-      "source_file": "app/Repositories/ManufacturerRepository.php",
-      "source_location": "L8",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_repositories_manufacturerrepository_manufacturerrepository",
-      "community": 1,
-      "community_name": "MetaTag",
-      "norm_label": "manufacturerrepository"
-    },
-    {
       "label": "ProductRepository",
       "file_type": "code",
       "source_file": "app/Repositories/ProductRepository.php",
@@ -845,6 +832,19 @@
       "norm_label": "manufacturer"
     },
     {
+      "label": "ManufacturerRepository",
+      "file_type": "code",
+      "source_file": "app/Repositories/ManufacturerRepository.php",
+      "source_location": "L8",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_repositories_manufacturerrepository_manufacturerrepository",
+      "community": 3,
+      "community_name": "Manufacturer",
+      "norm_label": "manufacturerrepository"
+    },
+    {
       "label": "ManufacturerService",
       "file_type": "code",
       "source_file": "app/Services/ManufacturerService.php",
@@ -856,45 +856,6 @@
       "community": 3,
       "community_name": "Manufacturer",
       "norm_label": "manufacturerservice"
-    },
-    {
-      "label": "AppLayout",
-      "file_type": "code",
-      "source_file": "app/View/Components/AppLayout.php",
-      "source_location": "L8",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_view_components_applayout_applayout",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "applayout"
-    },
-    {
-      "label": "FeedbackForm",
-      "file_type": "code",
-      "source_file": "app/View/Components/FeedbackForm.php",
-      "source_location": "L9",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_view_components_feedbackform_feedbackform",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "feedbackform"
-    },
-    {
-      "label": "GuestLayout",
-      "file_type": "code",
-      "source_file": "app/View/Components/GuestLayout.php",
-      "source_location": "L8",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_view_components_guestlayout_guestlayout",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "guestlayout"
     },
     {
       "label": "MetaTagRequest",
@@ -1053,6 +1014,58 @@
       "norm_label": "productfilter"
     },
     {
+      "label": "Door",
+      "file_type": "code",
+      "source_file": "app/Models/Door.php",
+      "source_location": "L10",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_models_door_door",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "door"
+    },
+    {
+      "label": "Fitting",
+      "file_type": "code",
+      "source_file": "app/Models/Fitting.php",
+      "source_location": "L10",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_models_fitting_fitting",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "fitting"
+    },
+    {
+      "label": "DoorRepository",
+      "file_type": "code",
+      "source_file": "app/Repositories/DoorRepository.php",
+      "source_location": "L9",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_repositories_doorrepository_doorrepository",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "doorrepository"
+    },
+    {
+      "label": "FittingRepository",
+      "file_type": "code",
+      "source_file": "app/Repositories/FittingRepository.php",
+      "source_location": "L9",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_repositories_fittingrepository_fittingrepository",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "fittingrepository"
+    },
+    {
       "label": "Kernel",
       "file_type": "code",
       "source_file": "app/Console/Kernel.php",
@@ -1144,19 +1157,6 @@
       "norm_label": "filtercontroller"
     },
     {
-      "label": "FilterV2Request",
-      "file_type": "code",
-      "source_file": "app/Http/Requests/FilterV2Request.php",
-      "source_location": "L8",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_http_requests_filterv2request_filterv2request",
-      "community": 5,
-      "community_name": "ApiResponse",
-      "norm_label": "filterv2request"
-    },
-    {
       "label": "ReviewRequest",
       "file_type": "code",
       "source_file": "app/Http/Requests/ReviewRequest.php",
@@ -1196,6 +1196,45 @@
       "norm_label": "globalfilterservice"
     },
     {
+      "label": "GenerateTagPagesCommand",
+      "file_type": "code",
+      "source_file": "app/Console/Commands/GenerateTagPagesCommand.php",
+      "source_location": "L13",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_console_commands_generatetagpagescommand_generatetagpagescommand",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "generatetagpagescommand"
+    },
+    {
+      "label": "ToggleFakeReviewsCommand",
+      "file_type": "code",
+      "source_file": "app/Console/Commands/ToggleFakeReviewsCommand.php",
+      "source_location": "L10",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_console_commands_togglefakereviewscommand_togglefakereviewscommand",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "togglefakereviewscommand"
+    },
+    {
+      "label": "SlugGenerateHelper",
+      "file_type": "code",
+      "source_file": "app/Helpers/SlugGenerateHelper.php",
+      "source_location": "L5",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_helpers_sluggeneratehelper_sluggeneratehelper",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "sluggeneratehelper"
+    },
+    {
       "label": "ReviewController",
       "file_type": "code",
       "source_file": "app/Http/Controllers/avi_dveri/admin/ReviewController.php",
@@ -1207,45 +1246,6 @@
       "community": 53,
       "community_name": "Review",
       "norm_label": "reviewcontroller"
-    },
-    {
-      "label": "Door",
-      "file_type": "code",
-      "source_file": "app/Models/Door.php",
-      "source_location": "L10",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_models_door_door",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "door"
-    },
-    {
-      "label": "Fitting",
-      "file_type": "code",
-      "source_file": "app/Models/Fitting.php",
-      "source_location": "L10",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_models_fitting_fitting",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "fitting"
-    },
-    {
-      "label": "Image",
-      "file_type": "code",
-      "source_file": "app/Models/Image.php",
-      "source_location": "L9",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_models_image_image",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "image"
     },
     {
       "label": "Review",
@@ -1261,32 +1261,6 @@
       "norm_label": "review"
     },
     {
-      "label": "DoorRepository",
-      "file_type": "code",
-      "source_file": "app/Repositories/DoorRepository.php",
-      "source_location": "L9",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_repositories_doorrepository_doorrepository",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "doorrepository"
-    },
-    {
-      "label": "FittingRepository",
-      "file_type": "code",
-      "source_file": "app/Repositories/FittingRepository.php",
-      "source_location": "L9",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_repositories_fittingrepository_fittingrepository",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "fittingrepository"
-    },
-    {
       "label": "ReviewService",
       "file_type": "code",
       "source_file": "app/Services/ReviewService.php",
@@ -1300,6 +1274,58 @@
       "norm_label": "reviewservice"
     },
     {
+      "label": "AppLayout",
+      "file_type": "code",
+      "source_file": "app/View/Components/AppLayout.php",
+      "source_location": "L8",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_view_components_applayout_applayout",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "applayout"
+    },
+    {
+      "label": "FeedbackForm",
+      "file_type": "code",
+      "source_file": "app/View/Components/FeedbackForm.php",
+      "source_location": "L9",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_view_components_feedbackform_feedbackform",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "feedbackform"
+    },
+    {
+      "label": "GuestLayout",
+      "file_type": "code",
+      "source_file": "app/View/Components/GuestLayout.php",
+      "source_location": "L8",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_view_components_guestlayout_guestlayout",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "guestlayout"
+    },
+    {
+      "label": "DatabaseSeeder",
+      "file_type": "code",
+      "source_file": "database/seeders/DatabaseSeeder.php",
+      "source_location": "L8",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "database_seeders_databaseseeder_databaseseeder",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "databaseseeder"
+    },
+    {
       "label": "ReviewSeeder",
       "file_type": "code",
       "source_file": "database/seeders/ReviewSeeder.php",
@@ -1311,6 +1337,32 @@
       "community": 53,
       "community_name": "Review",
       "norm_label": "reviewseeder"
+    },
+    {
+      "label": "TagSeeder",
+      "file_type": "code",
+      "source_file": "database/seeders/TagSeeder.php",
+      "source_location": "L9",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "database_seeders_tagseeder_tagseeder",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "tagseeder"
+    },
+    {
+      "label": "FilterV2Request",
+      "file_type": "code",
+      "source_file": "app/Http/Requests/FilterV2Request.php",
+      "source_location": "L8",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "app_http_requests_filterv2request_filterv2request",
+      "community": 54,
+      "community_name": "FilterV2Request",
+      "norm_label": "filterv2request"
     },
     {
       "label": "GetMetaTagsProductDTO",
@@ -1495,19 +1547,6 @@
       "norm_label": "convertavidveristaticimagestowebpcommand"
     },
     {
-      "label": "GenerateTagPagesCommand",
-      "file_type": "code",
-      "source_file": "app/Console/Commands/GenerateTagPagesCommand.php",
-      "source_location": "L13",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_console_commands_generatetagpagescommand_generatetagpagescommand",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "generatetagpagescommand"
-    },
-    {
       "label": "MigrateAllImagesToWebpCommand",
       "file_type": "code",
       "source_file": "app/Console/Commands/MigrateAllImagesToWebpCommand.php",
@@ -1534,19 +1573,6 @@
       "norm_label": "migratestorageimagestowebpcommand"
     },
     {
-      "label": "ToggleFakeReviewsCommand",
-      "file_type": "code",
-      "source_file": "app/Console/Commands/ToggleFakeReviewsCommand.php",
-      "source_location": "L10",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "app_console_commands_togglefakereviewscommand_togglefakereviewscommand",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "togglefakereviewscommand"
-    },
-    {
       "label": "ConvertUploadedImageToWebpHelper",
       "file_type": "code",
       "source_file": "app/Helpers/ConvertUploadedImageToWebpHelper.php",
@@ -1560,17 +1586,17 @@
       "norm_label": "convertuploadedimagetowebphelper"
     },
     {
-      "label": "SlugGenerateHelper",
+      "label": "Image",
       "file_type": "code",
-      "source_file": "app/Helpers/SlugGenerateHelper.php",
-      "source_location": "L5",
+      "source_file": "app/Models/Image.php",
+      "source_location": "L9",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "id": "app_helpers_sluggeneratehelper_sluggeneratehelper",
+      "id": "app_models_image_image",
       "community": 8,
       "community_name": "ImageService",
-      "norm_label": "sluggeneratehelper"
+      "norm_label": "image"
     },
     {
       "label": "ImageRepository",
@@ -1597,32 +1623,6 @@
       "community": 8,
       "community_name": "ImageService",
       "norm_label": "imageservice"
-    },
-    {
-      "label": "DatabaseSeeder",
-      "file_type": "code",
-      "source_file": "database/seeders/DatabaseSeeder.php",
-      "source_location": "L8",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "database_seeders_databaseseeder_databaseseeder",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "databaseseeder"
-    },
-    {
-      "label": "TagSeeder",
-      "file_type": "code",
-      "source_file": "database/seeders/TagSeeder.php",
-      "source_location": "L9",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "id": "database_seeders_tagseeder_tagseeder",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "tagseeder"
     },
     {
       "label": "PreventRequestsDuringMaintenance",
@@ -4207,18 +4207,6 @@
       "norm_label": ".update()"
     },
     {
-      "label": ".index()",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/avi_dveri/admin/ReviewController.php",
-      "source_location": "L17",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_http_controllers_avi_dveri_admin_reviewcontroller_reviewcontroller_index",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": ".index()"
-    },
-    {
       "label": ".authorize()",
       "file_type": "code",
       "source_file": "app/Http/Requests/CreateManufacturerRequest.php",
@@ -4289,18 +4277,6 @@
       "community": 3,
       "community_name": "Manufacturer",
       "norm_label": ".rules()"
-    },
-    {
-      "label": ".products()",
-      "file_type": "code",
-      "source_file": "app/Models/Manufacturer.php",
-      "source_location": "L22",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_models_manufacturer_manufacturer_products",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": ".products()"
     },
     {
       "label": ".create()",
@@ -4397,54 +4373,6 @@
       "community": 3,
       "community_name": "Manufacturer",
       "norm_label": ".update()"
-    },
-    {
-      "label": ".render()",
-      "file_type": "code",
-      "source_file": "app/View/Components/AppLayout.php",
-      "source_location": "L13",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_view_components_applayout_applayout_render",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": ".render()"
-    },
-    {
-      "label": ".__construct()",
-      "file_type": "code",
-      "source_file": "app/View/Components/FeedbackForm.php",
-      "source_location": "L14",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_view_components_feedbackform_feedbackform_construct",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": ".__construct()"
-    },
-    {
-      "label": ".render()",
-      "file_type": "code",
-      "source_file": "app/View/Components/FeedbackForm.php",
-      "source_location": "L21",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_view_components_feedbackform_feedbackform_render",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": ".render()"
-    },
-    {
-      "label": ".render()",
-      "file_type": "code",
-      "source_file": "app/View/Components/GuestLayout.php",
-      "source_location": "L13",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_view_components_guestlayout_guestlayout_render",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": ".render()"
     },
     {
       "label": ".authorize()",
@@ -4963,6 +4891,30 @@
       "norm_label": ".type()"
     },
     {
+      "label": ".products()",
+      "file_type": "code",
+      "source_file": "app/Models/Manufacturer.php",
+      "source_location": "L22",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_models_manufacturer_manufacturer_products",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": ".products()"
+    },
+    {
+      "label": ".products()",
+      "file_type": "code",
+      "source_file": "app/Models/Tag.php",
+      "source_location": "L35",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_models_tag_tag_products",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": ".products()"
+    },
+    {
       "label": ".scopeVisible()",
       "file_type": "code",
       "source_file": "app/Models/Tag.php",
@@ -4997,6 +4949,54 @@
       "community": 4,
       "community_name": "Illuminate\\Database\\Eloquent\\Builder",
       "norm_label": "scopefilter()"
+    },
+    {
+      "label": ".createDoor()",
+      "file_type": "code",
+      "source_file": "app/Repositories/DoorRepository.php",
+      "source_location": "L11",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_repositories_doorrepository_doorrepository_createdoor",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": ".createdoor()"
+    },
+    {
+      "label": ".updateDoor()",
+      "file_type": "code",
+      "source_file": "app/Repositories/DoorRepository.php",
+      "source_location": "L34",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_repositories_doorrepository_doorrepository_updatedoor",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": ".updatedoor()"
+    },
+    {
+      "label": ".createFitting()",
+      "file_type": "code",
+      "source_file": "app/Repositories/FittingRepository.php",
+      "source_location": "L11",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_repositories_fittingrepository_fittingrepository_createfitting",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": ".createfitting()"
+    },
+    {
+      "label": ".updateFitting()",
+      "file_type": "code",
+      "source_file": "app/Repositories/FittingRepository.php",
+      "source_location": "L22",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_repositories_fittingrepository_fittingrepository_updatefitting",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": ".updatefitting()"
     },
     {
       "label": ".commands()",
@@ -5155,42 +5155,6 @@
       "norm_label": ".filter()"
     },
     {
-      "label": ".filterV2()",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/FilterController.php",
-      "source_location": "L35",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_http_controllers_filtercontroller_filtercontroller_filterv2",
-      "community": 5,
-      "community_name": "ApiResponse",
-      "norm_label": ".filterv2()"
-    },
-    {
-      "label": ".authorize()",
-      "file_type": "code",
-      "source_file": "app/Http/Requests/FilterV2Request.php",
-      "source_location": "L10",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_http_requests_filterv2request_filterv2request_authorize",
-      "community": 5,
-      "community_name": "ApiResponse",
-      "norm_label": ".authorize()"
-    },
-    {
-      "label": ".rules()",
-      "file_type": "code",
-      "source_file": "app/Http/Requests/FilterV2Request.php",
-      "source_location": "L15",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_http_requests_filterv2request_filterv2request_rules",
-      "community": 5,
-      "community_name": "ApiResponse",
-      "norm_label": ".rules()"
-    },
-    {
       "label": ".authorize()",
       "file_type": "code",
       "source_file": "app/Http/Requests/ReviewRequest.php",
@@ -5251,6 +5215,54 @@
       "norm_label": ".filter()"
     },
     {
+      "label": ".handle()",
+      "file_type": "code",
+      "source_file": "app/Console/Commands/GenerateTagPagesCommand.php",
+      "source_location": "L19",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_console_commands_generatetagpagescommand_generatetagpagescommand_handle",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".handle()"
+    },
+    {
+      "label": ".handle()",
+      "file_type": "code",
+      "source_file": "app/Console/Commands/ToggleFakeReviewsCommand.php",
+      "source_location": "L16",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_console_commands_togglefakereviewscommand_togglefakereviewscommand_handle",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".handle()"
+    },
+    {
+      "label": ".removeStopWords()",
+      "file_type": "code",
+      "source_file": "app/Helpers/SlugGenerateHelper.php",
+      "source_location": "L55",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_helpers_sluggeneratehelper_sluggeneratehelper_removestopwords",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".removestopwords()"
+    },
+    {
+      "label": ".slug()",
+      "file_type": "code",
+      "source_file": "app/Helpers/SlugGenerateHelper.php",
+      "source_location": "L22",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_helpers_sluggeneratehelper_sluggeneratehelper_slug",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".slug()"
+    },
+    {
       "label": ".__construct()",
       "file_type": "code",
       "source_file": "app/Http/Controllers/avi_dveri/admin/ReviewController.php",
@@ -5275,6 +5287,18 @@
       "norm_label": ".hide()"
     },
     {
+      "label": ".index()",
+      "file_type": "code",
+      "source_file": "app/Http/Controllers/avi_dveri/admin/ReviewController.php",
+      "source_location": "L17",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_http_controllers_avi_dveri_admin_reviewcontroller_reviewcontroller_index",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".index()"
+    },
+    {
       "label": ".restore()",
       "file_type": "code",
       "source_file": "app/Http/Controllers/avi_dveri/admin/ReviewController.php",
@@ -5285,18 +5309,6 @@
       "community": 53,
       "community_name": "Review",
       "norm_label": ".restore()"
-    },
-    {
-      "label": ".imageable()",
-      "file_type": "code",
-      "source_file": "app/Models/Image.php",
-      "source_location": "L24",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_models_image_image_imageable",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": ".imageable()"
     },
     {
       "label": ".reviewable()",
@@ -5321,66 +5333,6 @@
       "community": 53,
       "community_name": "Review",
       "norm_label": ".scopevisible()"
-    },
-    {
-      "label": ".products()",
-      "file_type": "code",
-      "source_file": "app/Models/Tag.php",
-      "source_location": "L35",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_models_tag_tag_products",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": ".products()"
-    },
-    {
-      "label": ".createDoor()",
-      "file_type": "code",
-      "source_file": "app/Repositories/DoorRepository.php",
-      "source_location": "L11",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_repositories_doorrepository_doorrepository_createdoor",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": ".createdoor()"
-    },
-    {
-      "label": ".updateDoor()",
-      "file_type": "code",
-      "source_file": "app/Repositories/DoorRepository.php",
-      "source_location": "L34",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_repositories_doorrepository_doorrepository_updatedoor",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": ".updatedoor()"
-    },
-    {
-      "label": ".createFitting()",
-      "file_type": "code",
-      "source_file": "app/Repositories/FittingRepository.php",
-      "source_location": "L11",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_repositories_fittingrepository_fittingrepository_createfitting",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": ".createfitting()"
-    },
-    {
-      "label": ".updateFitting()",
-      "file_type": "code",
-      "source_file": "app/Repositories/FittingRepository.php",
-      "source_location": "L22",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_repositories_fittingrepository_fittingrepository_updatefitting",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": ".updatefitting()"
     },
     {
       "label": ".hide()",
@@ -5455,6 +5407,66 @@
       "norm_label": ".storeforproduct()"
     },
     {
+      "label": ".render()",
+      "file_type": "code",
+      "source_file": "app/View/Components/AppLayout.php",
+      "source_location": "L13",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_view_components_applayout_applayout_render",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".render()"
+    },
+    {
+      "label": ".__construct()",
+      "file_type": "code",
+      "source_file": "app/View/Components/FeedbackForm.php",
+      "source_location": "L14",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_view_components_feedbackform_feedbackform_construct",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".__construct()"
+    },
+    {
+      "label": ".render()",
+      "file_type": "code",
+      "source_file": "app/View/Components/FeedbackForm.php",
+      "source_location": "L21",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_view_components_feedbackform_feedbackform_render",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".render()"
+    },
+    {
+      "label": ".render()",
+      "file_type": "code",
+      "source_file": "app/View/Components/GuestLayout.php",
+      "source_location": "L13",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_view_components_guestlayout_guestlayout_render",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".render()"
+    },
+    {
+      "label": ".run()",
+      "file_type": "code",
+      "source_file": "database/seeders/DatabaseSeeder.php",
+      "source_location": "L13",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "database_seeders_databaseseeder_databaseseeder_run",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".run()"
+    },
+    {
       "label": ".run()",
       "file_type": "code",
       "source_file": "database/seeders/ReviewSeeder.php",
@@ -5465,6 +5477,54 @@
       "community": 53,
       "community_name": "Review",
       "norm_label": ".run()"
+    },
+    {
+      "label": ".run()",
+      "file_type": "code",
+      "source_file": "database/seeders/TagSeeder.php",
+      "source_location": "L43",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "database_seeders_tagseeder_tagseeder_run",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": ".run()"
+    },
+    {
+      "label": ".filterV2()",
+      "file_type": "code",
+      "source_file": "app/Http/Controllers/FilterController.php",
+      "source_location": "L35",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_http_controllers_filtercontroller_filtercontroller_filterv2",
+      "community": 54,
+      "community_name": "FilterV2Request",
+      "norm_label": ".filterv2()"
+    },
+    {
+      "label": ".authorize()",
+      "file_type": "code",
+      "source_file": "app/Http/Requests/FilterV2Request.php",
+      "source_location": "L10",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_http_requests_filterv2request_filterv2request_authorize",
+      "community": 54,
+      "community_name": "FilterV2Request",
+      "norm_label": ".authorize()"
+    },
+    {
+      "label": ".rules()",
+      "file_type": "code",
+      "source_file": "app/Http/Requests/FilterV2Request.php",
+      "source_location": "L15",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "app_http_requests_filterv2request_filterv2request_rules",
+      "community": 54,
+      "community_name": "FilterV2Request",
+      "norm_label": ".rules()"
     },
     {
       "label": ".__construct()",
@@ -5805,18 +5865,6 @@
     {
       "label": ".handle()",
       "file_type": "code",
-      "source_file": "app/Console/Commands/GenerateTagPagesCommand.php",
-      "source_location": "L19",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_console_commands_generatetagpagescommand_generatetagpagescommand_handle",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": ".handle()"
-    },
-    {
-      "label": ".handle()",
-      "file_type": "code",
       "source_file": "app/Console/Commands/MigrateAllImagesToWebpCommand.php",
       "source_location": "L21",
       "_callable": true,
@@ -5846,18 +5894,6 @@
       "_callable": true,
       "_origin": "ast",
       "id": "app_console_commands_migratestorageimagestowebpcommand_migratestorageimagestowebpcommand_handle",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": ".handle()"
-    },
-    {
-      "label": ".handle()",
-      "file_type": "code",
-      "source_file": "app/Console/Commands/ToggleFakeReviewsCommand.php",
-      "source_location": "L16",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_console_commands_togglefakereviewscommand_togglefakereviewscommand_handle",
       "community": 8,
       "community_name": "ImageService",
       "norm_label": ".handle()"
@@ -5899,28 +5935,16 @@
       "norm_label": "save_image()"
     },
     {
-      "label": ".removeStopWords()",
+      "label": ".imageable()",
       "file_type": "code",
-      "source_file": "app/Helpers/SlugGenerateHelper.php",
-      "source_location": "L55",
+      "source_file": "app/Models/Image.php",
+      "source_location": "L24",
       "_callable": true,
       "_origin": "ast",
-      "id": "app_helpers_sluggeneratehelper_sluggeneratehelper_removestopwords",
+      "id": "app_models_image_image_imageable",
       "community": 8,
       "community_name": "ImageService",
-      "norm_label": ".removestopwords()"
-    },
-    {
-      "label": ".slug()",
-      "file_type": "code",
-      "source_file": "app/Helpers/SlugGenerateHelper.php",
-      "source_location": "L22",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "app_helpers_sluggeneratehelper_sluggeneratehelper_slug",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": ".slug()"
+      "norm_label": ".imageable()"
     },
     {
       "label": ".deleteImage()",
@@ -5993,30 +6017,6 @@
       "community": 8,
       "community_name": "ImageService",
       "norm_label": ".deleteoldimages()"
-    },
-    {
-      "label": ".run()",
-      "file_type": "code",
-      "source_file": "database/seeders/DatabaseSeeder.php",
-      "source_location": "L13",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "database_seeders_databaseseeder_databaseseeder_run",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": ".run()"
-    },
-    {
-      "label": ".run()",
-      "file_type": "code",
-      "source_file": "database/seeders/TagSeeder.php",
-      "source_location": "L43",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "database_seeders_tagseeder_tagseeder_run",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": ".run()"
     },
     {
       "label": ".editProductTemplate()",
@@ -7272,39 +7272,6 @@
       "norm_label": "2019_08_19_000000_create_failed_jobs_table.php"
     },
     {
-      "label": "MailRequest.php",
-      "file_type": "code",
-      "source_file": "app/Http/Requests/MailRequest.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_http_requests_mailrequest",
-      "community": 108,
-      "community_name": "MailRequest",
-      "norm_label": "mailrequest.php"
-    },
-    {
-      "label": "ReviewRequest.php",
-      "file_type": "code",
-      "source_file": "app/Http/Requests/ReviewRequest.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_http_requests_reviewrequest",
-      "community": 108,
-      "community_name": "MailRequest",
-      "norm_label": "reviewrequest.php"
-    },
-    {
-      "label": "Illuminate\\Support\\Facades\\Http",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "illuminate_support_facades_http",
-      "community": 108,
-      "community_name": "MailRequest",
-      "norm_label": "illuminate\\support\\facades\\http"
-    },
-    {
       "label": "2026_08_08_140000_create_tags_tables.php",
       "file_type": "code",
       "source_file": "database/migrations/2026_08_08_140000_create_tags_tables.php",
@@ -7778,26 +7745,15 @@
       "norm_label": "filterrequest.php"
     },
     {
-      "label": "FilterV2Request.php",
+      "label": "MailRequest.php",
       "file_type": "code",
-      "source_file": "app/Http/Requests/FilterV2Request.php",
+      "source_file": "app/Http/Requests/MailRequest.php",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_http_requests_filterv2request",
+      "id": "app_http_requests_mailrequest",
       "community": 13,
       "community_name": "Illuminate\\Foundation\\Http\\FormRequest",
-      "norm_label": "filterv2request.php"
-    },
-    {
-      "label": "ProductRequest.php",
-      "file_type": "code",
-      "source_file": "app/Http/Requests/ProductRequest.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_http_requests_productrequest",
-      "community": 13,
-      "community_name": "Illuminate\\Foundation\\Http\\FormRequest",
-      "norm_label": "productrequest.php"
+      "norm_label": "mailrequest.php"
     },
     {
       "label": "ProfileUpdateRequest.php",
@@ -7811,15 +7767,15 @@
       "norm_label": "profileupdaterequest.php"
     },
     {
-      "label": "UpdateManufacturerRequest.php",
+      "label": "ReviewRequest.php",
       "file_type": "code",
-      "source_file": "app/Http/Requests/UpdateManufacturerRequest.php",
+      "source_file": "app/Http/Requests/ReviewRequest.php",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_http_requests_updatemanufacturerrequest",
+      "id": "app_http_requests_reviewrequest",
       "community": 13,
       "community_name": "Illuminate\\Foundation\\Http\\FormRequest",
-      "norm_label": "updatemanufacturerrequest.php"
+      "norm_label": "reviewrequest.php"
     },
     {
       "label": "Illuminate\\Foundation\\Http\\FormRequest",
@@ -7833,15 +7789,15 @@
       "norm_label": "illuminate\\foundation\\http\\formrequest"
     },
     {
-      "label": "Illuminate\\Validation\\Rule",
+      "label": "Illuminate\\Support\\Facades\\Http",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "id": "illuminate_validation_rule",
+      "id": "illuminate_support_facades_http",
       "community": 13,
       "community_name": "Illuminate\\Foundation\\Http\\FormRequest",
-      "norm_label": "illuminate\\validation\\rule"
+      "norm_label": "illuminate\\support\\facades\\http"
     },
     {
       "label": "config/auth.php",
@@ -11386,6 +11342,28 @@
       "norm_label": "createmanufacturerrequest.php"
     },
     {
+      "label": "UpdateManufacturerRequest.php",
+      "file_type": "code",
+      "source_file": "app/Http/Requests/UpdateManufacturerRequest.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_http_requests_updatemanufacturerrequest",
+      "community": 3,
+      "community_name": "Manufacturer",
+      "norm_label": "updatemanufacturerrequest.php"
+    },
+    {
+      "label": "ManufacturerRepository.php",
+      "file_type": "code",
+      "source_file": "app/Repositories/ManufacturerRepository.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_repositories_manufacturerrepository",
+      "community": 3,
+      "community_name": "Manufacturer",
+      "norm_label": "manufacturerrepository.php"
+    },
+    {
       "label": "ManufacturerService.php",
       "file_type": "code",
       "source_file": "app/Services/ManufacturerService.php",
@@ -11395,50 +11373,6 @@
       "community": 3,
       "community_name": "Manufacturer",
       "norm_label": "manufacturerservice.php"
-    },
-    {
-      "label": "AppLayout.php",
-      "file_type": "code",
-      "source_file": "app/View/Components/AppLayout.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_view_components_applayout",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "applayout.php"
-    },
-    {
-      "label": "FeedbackForm.php",
-      "file_type": "code",
-      "source_file": "app/View/Components/FeedbackForm.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_view_components_feedbackform",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "feedbackform.php"
-    },
-    {
-      "label": "GuestLayout.php",
-      "file_type": "code",
-      "source_file": "app/View/Components/GuestLayout.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_view_components_guestlayout",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "guestlayout.php"
-    },
-    {
-      "label": "Closure",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "closure",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "closure"
     },
     {
       "label": "Illuminate\\Contracts\\Foundation\\Application",
@@ -11461,39 +11395,6 @@
       "community": 3,
       "community_name": "Manufacturer",
       "norm_label": "illuminate\\contracts\\view\\factory"
-    },
-    {
-      "label": "Illuminate\\Contracts\\View\\View",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "illuminate_contracts_view_view",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "illuminate\\contracts\\view\\view"
-    },
-    {
-      "label": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "illuminate_database_eloquent_relations_hasmany",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "illuminate\\database\\eloquent\\relations\\hasmany"
-    },
-    {
-      "label": "Illuminate\\View\\Component",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "illuminate_view_component",
-      "community": 3,
-      "community_name": "Manufacturer",
-      "norm_label": "illuminate\\view\\component"
     },
     {
       "label": "MetaTagRequest.php",
@@ -11958,6 +11859,17 @@
       "norm_label": "includes.avi-dveri.product_card_labels"
     },
     {
+      "label": "includes.avi-dveri.product_rating_stars",
+      "file_type": "code",
+      "source_file": "resources/views/avi-dveri/avi-dveri/product_page.blade.php",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "resources_views_avi_dveri_avi_dveri_product_page_blade_php_includes_avi_dveri_product_rating_stars",
+      "community": 37,
+      "community_name": "product_page.blade.php",
+      "norm_label": "includes.avi-dveri.product_rating_stars"
+    },
+    {
       "label": "includes.avi-dveri.product_route",
       "file_type": "code",
       "source_file": "resources/views/avi-dveri/avi-dveri/product_page.blade.php",
@@ -12123,6 +12035,17 @@
       "norm_label": "avi-dveri.admin.partials.slug_autofill"
     },
     {
+      "label": "AdminController.php",
+      "file_type": "code",
+      "source_file": "app/Http/Controllers/avi_dveri/admin/AdminController.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_http_controllers_avi_dveri_admin_admincontroller",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "admincontroller.php"
+    },
+    {
       "label": "AbstractFilter.php",
       "file_type": "code",
       "source_file": "app/Http/Filters/AbstractFilter.php",
@@ -12156,6 +12079,138 @@
       "norm_label": "productfilter.php"
     },
     {
+      "label": "Door.php",
+      "file_type": "code",
+      "source_file": "app/Models/Door.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_door",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "door.php"
+    },
+    {
+      "label": "Fitting.php",
+      "file_type": "code",
+      "source_file": "app/Models/Fitting.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_fitting",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "fitting.php"
+    },
+    {
+      "label": "Image.php",
+      "file_type": "code",
+      "source_file": "app/Models/Image.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_image",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "image.php"
+    },
+    {
+      "label": "Manufacturer.php",
+      "file_type": "code",
+      "source_file": "app/Models/Manufacturer.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_manufacturer",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "manufacturer.php"
+    },
+    {
+      "label": "MetaTag.php",
+      "file_type": "code",
+      "source_file": "app/Models/MetaTag.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_metatag",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "metatag.php"
+    },
+    {
+      "label": "MetaTemplateProduct.php",
+      "file_type": "code",
+      "source_file": "app/Models/MetaTemplateProduct.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_metatemplateproduct",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "metatemplateproduct.php"
+    },
+    {
+      "label": "Product.php",
+      "file_type": "code",
+      "source_file": "app/Models/Product.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_product",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "product.php"
+    },
+    {
+      "label": "Review.php",
+      "file_type": "code",
+      "source_file": "app/Models/Review.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_review",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "review.php"
+    },
+    {
+      "label": "Tag.php",
+      "file_type": "code",
+      "source_file": "app/Models/Tag.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_tag",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "tag.php"
+    },
+    {
+      "label": "Filterable.php",
+      "file_type": "code",
+      "source_file": "app/Models/Traits/Filterable.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_models_traits_filterable",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "filterable.php"
+    },
+    {
+      "label": "DoorRepository.php",
+      "file_type": "code",
+      "source_file": "app/Repositories/DoorRepository.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_repositories_doorrepository",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "doorrepository.php"
+    },
+    {
+      "label": "FittingRepository.php",
+      "file_type": "code",
+      "source_file": "app/Repositories/FittingRepository.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_repositories_fittingrepository",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "fittingrepository.php"
+    },
+    {
       "label": "FilterInterface",
       "file_type": "code",
       "source_file": "",
@@ -12176,6 +12231,61 @@
       "community": 4,
       "community_name": "Illuminate\\Database\\Eloquent\\Builder",
       "norm_label": "illuminate\\database\\eloquent\\builder"
+    },
+    {
+      "label": "Illuminate\\Database\\Eloquent\\Factories\\HasFactory",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "illuminate_database_eloquent_factories_hasfactory",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "illuminate\\database\\eloquent\\factories\\hasfactory"
+    },
+    {
+      "label": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "illuminate_database_eloquent_model",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "illuminate\\database\\eloquent\\model"
+    },
+    {
+      "label": "Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "illuminate_database_eloquent_relations_belongstomany",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "illuminate\\database\\eloquent\\relations\\belongstomany"
+    },
+    {
+      "label": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "illuminate_database_eloquent_relations_hasmany",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "illuminate\\database\\eloquent\\relations\\hasmany"
+    },
+    {
+      "label": "Illuminate\\Database\\Eloquent\\Relations\\MorphTo",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "illuminate_database_eloquent_relations_morphto",
+      "community": 4,
+      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
+      "norm_label": "illuminate\\database\\eloquent\\relations\\morphto"
     },
     {
       "label": "Console/Kernel.php",
@@ -12308,6 +12418,17 @@
       "community": 42,
       "community_name": "avi-dveri/index.blade.php",
       "norm_label": "includes.avi-dveri.product_card_labels"
+    },
+    {
+      "label": "includes.avi-dveri.product_rating_stars",
+      "file_type": "code",
+      "source_file": "resources/views/avi-dveri/avi-dveri/index.blade.php",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "resources_views_avi_dveri_avi_dveri_index_blade_php_includes_avi_dveri_product_rating_stars",
+      "community": 42,
+      "community_name": "avi-dveri/index.blade.php",
+      "norm_label": "includes.avi-dveri.product_rating_stars"
     },
     {
       "label": "includes.avi-dveri.product_route",
@@ -13091,15 +13212,37 @@
       "norm_label": "includes.avi-dveri.products"
     },
     {
-      "label": "AdminController.php",
+      "label": "GenerateTagPagesCommand.php",
       "file_type": "code",
-      "source_file": "app/Http/Controllers/avi_dveri/admin/AdminController.php",
+      "source_file": "app/Console/Commands/GenerateTagPagesCommand.php",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_http_controllers_avi_dveri_admin_admincontroller",
+      "id": "app_console_commands_generatetagpagescommand",
       "community": 53,
       "community_name": "Review",
-      "norm_label": "admincontroller.php"
+      "norm_label": "generatetagpagescommand.php"
+    },
+    {
+      "label": "ToggleFakeReviewsCommand.php",
+      "file_type": "code",
+      "source_file": "app/Console/Commands/ToggleFakeReviewsCommand.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_console_commands_togglefakereviewscommand",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "togglefakereviewscommand.php"
+    },
+    {
+      "label": "SlugGenerateHelper.php",
+      "file_type": "code",
+      "source_file": "app/Helpers/SlugGenerateHelper.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_helpers_sluggeneratehelper",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "sluggeneratehelper.php"
     },
     {
       "label": "admin/ReviewController.php",
@@ -13113,138 +13256,6 @@
       "norm_label": "admin/reviewcontroller.php"
     },
     {
-      "label": "Door.php",
-      "file_type": "code",
-      "source_file": "app/Models/Door.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_door",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "door.php"
-    },
-    {
-      "label": "Fitting.php",
-      "file_type": "code",
-      "source_file": "app/Models/Fitting.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_fitting",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "fitting.php"
-    },
-    {
-      "label": "Image.php",
-      "file_type": "code",
-      "source_file": "app/Models/Image.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_image",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "image.php"
-    },
-    {
-      "label": "Manufacturer.php",
-      "file_type": "code",
-      "source_file": "app/Models/Manufacturer.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_manufacturer",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "manufacturer.php"
-    },
-    {
-      "label": "MetaTag.php",
-      "file_type": "code",
-      "source_file": "app/Models/MetaTag.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_metatag",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "metatag.php"
-    },
-    {
-      "label": "MetaTemplateProduct.php",
-      "file_type": "code",
-      "source_file": "app/Models/MetaTemplateProduct.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_metatemplateproduct",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "metatemplateproduct.php"
-    },
-    {
-      "label": "Product.php",
-      "file_type": "code",
-      "source_file": "app/Models/Product.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_product",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "product.php"
-    },
-    {
-      "label": "Review.php",
-      "file_type": "code",
-      "source_file": "app/Models/Review.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_review",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "review.php"
-    },
-    {
-      "label": "Tag.php",
-      "file_type": "code",
-      "source_file": "app/Models/Tag.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_tag",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "tag.php"
-    },
-    {
-      "label": "Filterable.php",
-      "file_type": "code",
-      "source_file": "app/Models/Traits/Filterable.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_models_traits_filterable",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "filterable.php"
-    },
-    {
-      "label": "DoorRepository.php",
-      "file_type": "code",
-      "source_file": "app/Repositories/DoorRepository.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_repositories_doorrepository",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "doorrepository.php"
-    },
-    {
-      "label": "FittingRepository.php",
-      "file_type": "code",
-      "source_file": "app/Repositories/FittingRepository.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_repositories_fittingrepository",
-      "community": 53,
-      "community_name": "Review",
-      "norm_label": "fittingrepository.php"
-    },
-    {
       "label": "ReviewService.php",
       "file_type": "code",
       "source_file": "app/Services/ReviewService.php",
@@ -13254,6 +13265,61 @@
       "community": 53,
       "community_name": "Review",
       "norm_label": "reviewservice.php"
+    },
+    {
+      "label": "AppLayout.php",
+      "file_type": "code",
+      "source_file": "app/View/Components/AppLayout.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_view_components_applayout",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "applayout.php"
+    },
+    {
+      "label": "FeedbackForm.php",
+      "file_type": "code",
+      "source_file": "app/View/Components/FeedbackForm.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_view_components_feedbackform",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "feedbackform.php"
+    },
+    {
+      "label": "GuestLayout.php",
+      "file_type": "code",
+      "source_file": "app/View/Components/GuestLayout.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_view_components_guestlayout",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "guestlayout.php"
+    },
+    {
+      "label": "Closure",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "closure",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "closure"
+    },
+    {
+      "label": "DatabaseSeeder.php",
+      "file_type": "code",
+      "source_file": "database/seeders/DatabaseSeeder.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "database_seeders_databaseseeder",
+      "community": 53,
+      "community_name": "Review",
+      "norm_label": "databaseseeder.php"
     },
     {
       "label": "ReviewSeeder.php",
@@ -13267,48 +13333,59 @@
       "norm_label": "reviewseeder.php"
     },
     {
-      "label": "Illuminate\\Database\\Eloquent\\Factories\\HasFactory",
+      "label": "TagSeeder.php",
       "file_type": "code",
-      "source_file": "",
-      "source_location": "",
+      "source_file": "database/seeders/TagSeeder.php",
+      "source_location": "L1",
       "_origin": "ast",
-      "id": "illuminate_database_eloquent_factories_hasfactory",
+      "id": "database_seeders_tagseeder",
       "community": 53,
       "community_name": "Review",
-      "norm_label": "illuminate\\database\\eloquent\\factories\\hasfactory"
+      "norm_label": "tagseeder.php"
     },
     {
-      "label": "Illuminate\\Database\\Eloquent\\Model",
+      "label": "Illuminate\\Contracts\\View\\View",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "id": "illuminate_database_eloquent_model",
+      "id": "illuminate_contracts_view_view",
       "community": 53,
       "community_name": "Review",
-      "norm_label": "illuminate\\database\\eloquent\\model"
+      "norm_label": "illuminate\\contracts\\view\\view"
     },
     {
-      "label": "Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany",
+      "label": "Illuminate\\Database\\Seeder",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "id": "illuminate_database_eloquent_relations_belongstomany",
+      "id": "illuminate_database_seeder",
       "community": 53,
       "community_name": "Review",
-      "norm_label": "illuminate\\database\\eloquent\\relations\\belongstomany"
+      "norm_label": "illuminate\\database\\seeder"
     },
     {
-      "label": "Illuminate\\Database\\Eloquent\\Relations\\MorphTo",
+      "label": "Illuminate\\View\\Component",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "id": "illuminate_database_eloquent_relations_morphto",
+      "id": "illuminate_view_component",
       "community": 53,
       "community_name": "Review",
-      "norm_label": "illuminate\\database\\eloquent\\relations\\morphto"
+      "norm_label": "illuminate\\view\\component"
+    },
+    {
+      "label": "FilterV2Request.php",
+      "file_type": "code",
+      "source_file": "app/Http/Requests/FilterV2Request.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_http_requests_filterv2request",
+      "community": 54,
+      "community_name": "FilterV2Request",
+      "norm_label": "filterv2request.php"
     },
     {
       "label": "eximer_doors.blade.php",
@@ -13608,17 +13685,6 @@
       "norm_label": "updatemetatagsproductdto.php"
     },
     {
-      "label": "ManufacturerRepository.php",
-      "file_type": "code",
-      "source_file": "app/Repositories/ManufacturerRepository.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_repositories_manufacturerrepository",
-      "community": 6,
-      "community_name": "MetaTemplateProduct",
-      "norm_label": "manufacturerrepository.php"
-    },
-    {
       "label": "MetaTagsProductRepository.php",
       "file_type": "code",
       "source_file": "app/Repositories/MetaTagsProductRepository.php",
@@ -13916,6 +13982,17 @@
       "norm_label": "includes.avi-dveri.product_card_labels"
     },
     {
+      "label": "includes.avi-dveri.product_rating_stars",
+      "file_type": "code",
+      "source_file": "resources/views/includes/avi-dveri/products.blade.php",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "resources_views_includes_avi_dveri_products_blade_php_includes_avi_dveri_product_rating_stars",
+      "community": 64,
+      "community_name": "avi-dveri/products.blade.php",
+      "norm_label": "includes.avi-dveri.product_rating_stars"
+    },
+    {
       "label": "includes.avi-dveri.product_route",
       "file_type": "code",
       "source_file": "resources/views/includes/avi-dveri/products.blade.php",
@@ -13947,6 +14024,17 @@
       "community": 65,
       "community_name": "TrustHosts",
       "norm_label": "illuminate\\http\\middleware\\trusthosts"
+    },
+    {
+      "label": "product_rating_stars.blade.php",
+      "file_type": "code",
+      "source_file": "resources/views/includes/avi-dveri/product_rating_stars.blade.php",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "resources_views_includes_avi_dveri_product_rating_stars_blade",
+      "community": 66,
+      "community_name": "product_rating_stars.blade.php",
+      "norm_label": "product_rating_stars.blade.php"
     },
     {
       "label": "README.md",
@@ -14444,17 +14532,6 @@
       "norm_label": "convertavidveristaticimagestowebpcommand.php"
     },
     {
-      "label": "GenerateTagPagesCommand.php",
-      "file_type": "code",
-      "source_file": "app/Console/Commands/GenerateTagPagesCommand.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_console_commands_generatetagpagescommand",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "generatetagpagescommand.php"
-    },
-    {
       "label": "MigrateAllImagesToWebpCommand.php",
       "file_type": "code",
       "source_file": "app/Console/Commands/MigrateAllImagesToWebpCommand.php",
@@ -14475,17 +14552,6 @@
       "community": 8,
       "community_name": "ImageService",
       "norm_label": "migratestorageimagestowebpcommand.php"
-    },
-    {
-      "label": "ToggleFakeReviewsCommand.php",
-      "file_type": "code",
-      "source_file": "app/Console/Commands/ToggleFakeReviewsCommand.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_console_commands_togglefakereviewscommand",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "togglefakereviewscommand.php"
     },
     {
       "label": "ConvertUploadedImageToWebpHelper.php",
@@ -14510,17 +14576,6 @@
       "norm_label": "save_image.php"
     },
     {
-      "label": "SlugGenerateHelper.php",
-      "file_type": "code",
-      "source_file": "app/Helpers/SlugGenerateHelper.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_helpers_sluggeneratehelper",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "sluggeneratehelper.php"
-    },
-    {
       "label": "ImageRepository.php",
       "file_type": "code",
       "source_file": "app/Repositories/ImageRepository.php",
@@ -14543,28 +14598,6 @@
       "norm_label": "imageservice.php"
     },
     {
-      "label": "DatabaseSeeder.php",
-      "file_type": "code",
-      "source_file": "database/seeders/DatabaseSeeder.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "database_seeders_databaseseeder",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "databaseseeder.php"
-    },
-    {
-      "label": "TagSeeder.php",
-      "file_type": "code",
-      "source_file": "database/seeders/TagSeeder.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "database_seeders_tagseeder",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "tagseeder.php"
-    },
-    {
       "label": "Illuminate\\Console\\Command",
       "file_type": "code",
       "source_file": "",
@@ -14574,17 +14607,6 @@
       "community": 8,
       "community_name": "ImageService",
       "norm_label": "illuminate\\console\\command"
-    },
-    {
-      "label": "Illuminate\\Database\\Seeder",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "illuminate_database_seeder",
-      "community": 8,
-      "community_name": "ImageService",
-      "norm_label": "illuminate\\database\\seeder"
     },
     {
       "label": "Illuminate\\Filesystem\\Filesystem",
@@ -14959,6 +14981,28 @@
       "community": 89,
       "community_name": "MetaPageRequest",
       "norm_label": "metapagerequest.php"
+    },
+    {
+      "label": "ProductRequest.php",
+      "file_type": "code",
+      "source_file": "app/Http/Requests/ProductRequest.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_http_requests_productrequest",
+      "community": 89,
+      "community_name": "MetaPageRequest",
+      "norm_label": "productrequest.php"
+    },
+    {
+      "label": "Illuminate\\Validation\\Rule",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "illuminate_validation_rule",
+      "community": 89,
+      "community_name": "MetaPageRequest",
+      "norm_label": "illuminate\\validation\\rule"
     },
     {
       "label": "MailController.php",
@@ -32434,6 +32478,17 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_views_avi_dveri_avi_dveri_index_blade",
+      "target": "resources_views_avi_dveri_avi_dveri_index_blade_php_includes_avi_dveri_product_rating_stars"
+    },
+    {
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "resources/views/avi-dveri/avi-dveri/index.blade.php",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_views_avi_dveri_avi_dveri_index_blade",
       "target": "resources_views_avi_dveri_avi_dveri_index_blade_php_includes_avi_dveri_product_route"
     },
     {
@@ -32490,6 +32545,17 @@
       "_origin": "ast",
       "source": "resources_views_avi_dveri_avi_dveri_product_page_blade",
       "target": "resources_views_avi_dveri_avi_dveri_product_page_blade_php_includes_avi_dveri_product_card_labels"
+    },
+    {
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "resources/views/avi-dveri/avi-dveri/product_page.blade.php",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_views_avi_dveri_avi_dveri_product_page_blade",
+      "target": "resources_views_avi_dveri_avi_dveri_product_page_blade_php_includes_avi_dveri_product_rating_stars"
     },
     {
       "relation": "includes",
@@ -32908,6 +32974,17 @@
       "_origin": "ast",
       "source": "resources_views_includes_avi_dveri_products_blade",
       "target": "resources_views_includes_avi_dveri_products_blade_php_includes_avi_dveri_product_card_labels"
+    },
+    {
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "resources/views/includes/avi-dveri/products.blade.php",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_views_includes_avi_dveri_products_blade",
+      "target": "resources_views_includes_avi_dveri_products_blade_php_includes_avi_dveri_product_rating_stars"
     },
     {
       "relation": "includes",
@@ -38672,5 +38749,5 @@
       "weight": 1.0
     }
   ],
-  "built_at_commit": "1e692d3a9b52c1344d0fe26bba36bdd05ac8ae20"
+  "built_at_commit": "e5fbbd30fb4d936775f0639a4cf7aa5575940fcf"
 }

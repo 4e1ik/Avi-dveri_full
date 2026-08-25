@@ -1,16 +1,16 @@
 # Graph Report - Avi-dveri_full  (2026-08-25)
 
 ## Corpus Check
-- 363 files · ~66,350 words
+- 364 files · ~66,448 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1338 nodes · 2010 edges · 262 communities (182 shown, 80 thin omitted)
+- 1342 nodes · 2013 edges · 264 communities (183 shown, 81 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 13 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1e692d3a`
+- Built from commit: `e5fbbd30`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -69,6 +69,7 @@
 - solid_doors.blade.php
 - avi-dveri/fittings/fittings.blade.php
 - Review
+- FilterV2Request
 - eximer_doors.blade.php
 - flex_enamel_doors.blade.php
 - mdf_doors.blade.php
@@ -195,7 +196,7 @@
 - **Local Docker application stack** — docker_compose_web, docker_compose_php_fpm, docker_compose_mysql, docker_compose_redis [EXTRACTED 1.00]
 - **Filter API v2 response composition** — docs_filter_api_v2_filter_api_v2, docs_filter_api_v2_apiresponse, docs_filter_api_v2_laravel_paginator, docs_filter_api_v2_product_dto [EXTRACTED 1.00]
 
-## Communities (262 total, 80 thin omitted)
+## Communities (264 total, 81 thin omitted)
 
 ### Community 0 - "Illuminate\Http\Request"
 Cohesion: 0.11
@@ -203,31 +204,31 @@ Nodes (12): NewPasswordController, PasswordController, Authenticate, RedirectIfA
 
 ### Community 1 - "MetaTag"
 Cohesion: 0.05
-Nodes (17): FilterDTO, DoorController, FittingController, MainController, PromotionsController, FilterRequest, MetaTag, ManufacturerRepository (+9 more)
+Nodes (16): FilterDTO, DoorController, FittingController, MainController, PromotionsController, FilterRequest, MetaTag, ProductRepository (+8 more)
 
 ### Community 2 - "User"
 Cohesion: 0.06
 Nodes (24): User, EventServiceProvider, CreatesApplication, Illuminate\Auth\Events\Registered, Illuminate\Auth\Events\Verified, Illuminate\Auth\Listeners\SendEmailVerificationNotification, Illuminate\Auth\Notifications\ResetPassword, Illuminate\Foundation\Auth\User (+16 more)
 
 ### Community 3 - "Manufacturer"
-Cohesion: 0.06
-Nodes (17): CreateManufacturerDTO, DestroyManufacturerDTO, UpdateManufacturerDTO, ManufacturerController, CreateManufacturerRequest, UpdateManufacturerRequest, Manufacturer, ManufacturerService (+9 more)
+Cohesion: 0.08
+Nodes (11): CreateManufacturerDTO, DestroyManufacturerDTO, UpdateManufacturerDTO, ManufacturerController, CreateManufacturerRequest, UpdateManufacturerRequest, Manufacturer, ManufacturerRepository (+3 more)
 
 ### Community 4 - "Illuminate\Database\Eloquent\Builder"
-Cohesion: 0.15
-Nodes (6): AbstractFilter, apply(), ProductFilter, scopeFilter(), FilterInterface, Illuminate\Database\Eloquent\Builder
+Cohesion: 0.07
+Nodes (15): AbstractFilter, apply(), ProductFilter, Door, Fitting, scopeFilter(), DoorRepository, FittingRepository (+7 more)
 
 ### Community 5 - "ApiResponse"
-Cohesion: 0.08
-Nodes (13): GlobalFilterDTO, ApiResponse, ManufacturerController, ReviewController, FilterController, FilterV2Request, ReviewRequest, CatalogFilterV2Service (+5 more)
+Cohesion: 0.09
+Nodes (12): GlobalFilterDTO, ApiResponse, ManufacturerController, ReviewController, FilterController, ReviewRequest, CatalogFilterV2Service, GlobalFilterService (+4 more)
 
 ### Community 6 - "MetaTemplateProduct"
-Cohesion: 0.15
+Cohesion: 0.16
 Nodes (6): GetMetaTagsProductDTO, UpdateMetaTagsProductDTO, MetaTemplateProduct, MetaTagsProductRepository, MetaTagsProductService, Illuminate\Support\Facades\DB
 
 ### Community 8 - "ImageService"
-Cohesion: 0.06
-Nodes (20): ConvertAviDveriStaticImagesToWebpCommand, GenerateTagPagesCommand, MigrateAllImagesToWebpCommand, MigrateStorageImagesToWebpCommand, ToggleFakeReviewsCommand, ConvertUploadedImageToWebpHelper, save_image(), SlugGenerateHelper (+12 more)
+Cohesion: 0.09
+Nodes (15): ConvertAviDveriStaticImagesToWebpCommand, MigrateAllImagesToWebpCommand, MigrateStorageImagesToWebpCommand, ConvertUploadedImageToWebpHelper, save_image(), Image, ImageRepository, ImageService (+7 more)
 
 ### Community 9 - "FeedbackMail"
 Cohesion: 0.17
@@ -238,8 +239,8 @@ Cohesion: 0.09
 Nodes (24): mysql (MariaDB 10.3), nginx:latest, php-fpm, redis, web (nginx), ApiResponse, Endpoint, Filter API v2 (+16 more)
 
 ### Community 13 - "Illuminate\Foundation\Http\FormRequest"
-Cohesion: 0.33
-Nodes (3): ProfileUpdateRequest, Illuminate\Foundation\Http\FormRequest, Illuminate\Validation\Rule
+Cohesion: 0.32
+Nodes (3): ProfileUpdateRequest, Illuminate\Foundation\Http\FormRequest, Illuminate\Support\Facades\Http
 
 ### Community 15 - "Graphify — установка и обновление"
 Cohesion: 0.11
@@ -310,8 +311,8 @@ Cohesion: 0.29
 Nodes (7): pestphp/pest-plugin, php-http/discovery, config, allow-plugins, optimize-autoloader, preferred-install, sort-packages
 
 ### Community 37 - "product_page.blade.php"
-Cohesion: 0.29
-Nodes (6): includes.avi-dveri.product_breadcrumbs, includes.avi-dveri.product_category, includes.avi-dveri.product_card_details, includes.avi-dveri.product_card_images, includes.avi-dveri.product_card_labels, includes.avi-dveri.product_route
+Cohesion: 0.25
+Nodes (7): includes.avi-dveri.product_breadcrumbs, includes.avi-dveri.product_category, includes.avi-dveri.product_card_details, includes.avi-dveri.product_card_images, includes.avi-dveri.product_card_labels, includes.avi-dveri.product_rating_stars, includes.avi-dveri.product_route
 
 ### Community 38 - "create_fitting.blade.php"
 Cohesion: 0.29
@@ -330,8 +331,8 @@ Cohesion: 0.33
 Nodes (4): Handler, Illuminate\Foundation\Exceptions\Handler, Symfony\Component\HttpKernel\Exception\NotFoundHttpException, Throwable
 
 ### Community 42 - "avi-dveri/index.blade.php"
-Cohesion: 0.33
-Nodes (5): includes.avi-dveri.home_benefits, includes.avi-dveri.product_card_details, includes.avi-dveri.product_card_images, includes.avi-dveri.product_card_labels, includes.avi-dveri.product_route
+Cohesion: 0.29
+Nodes (6): includes.avi-dveri.home_benefits, includes.avi-dveri.product_card_details, includes.avi-dveri.product_card_images, includes.avi-dveri.product_card_labels, includes.avi-dveri.product_rating_stars, includes.avi-dveri.product_route
 
 ### Community 43 - "apartment_doors.blade.php"
 Cohesion: 0.33
@@ -374,8 +375,8 @@ Cohesion: 0.33
 Nodes (5): includes.avi-dveri.aside_catalog, includes.avi-dveri.aside_filter, includes.avi-dveri.catalog_tags, includes.avi-dveri.faq, includes.avi-dveri.products
 
 ### Community 53 - "Review"
-Cohesion: 0.09
-Nodes (13): ReviewController, Door, Fitting, Image, Review, DoorRepository, FittingRepository, ReviewService (+5 more)
+Cohesion: 0.07
+Nodes (16): GenerateTagPagesCommand, ToggleFakeReviewsCommand, SlugGenerateHelper, ReviewController, Review, ReviewService, AppLayout, FeedbackForm (+8 more)
 
 ### Community 55 - "eximer_doors.blade.php"
 Cohesion: 0.40
@@ -414,8 +415,8 @@ Cohesion: 0.40
 Nodes (4): includes.avi-dveri.aside_catalog, includes.avi-dveri.aside_filter, includes.avi-dveri.catalog_tags, includes.avi-dveri.products
 
 ### Community 64 - "avi-dveri/products.blade.php"
-Cohesion: 0.40
-Nodes (4): includes.avi-dveri.product_card_details, includes.avi-dveri.product_card_images, includes.avi-dveri.product_card_labels, includes.avi-dveri.product_route
+Cohesion: 0.33
+Nodes (5): includes.avi-dveri.product_card_details, includes.avi-dveri.product_card_images, includes.avi-dveri.product_card_labels, includes.avi-dveri.product_rating_stars, includes.avi-dveri.product_route
 
 ### Community 67 - "README.md"
 Cohesion: 0.22
@@ -470,24 +471,24 @@ Cohesion: 0.40
 Nodes (4): Monolog\Handler\NullHandler, Monolog\Handler\StreamHandler, Monolog\Handler\SyslogUdpHandler, Monolog\Processor\PsrLogMessageProcessor
 
 ## Knowledge Gaps
-- **290 isolated node(s):** `name`, `type`, `description`, `laravel`, `framework` (+285 more)
+- **293 isolated node(s):** `name`, `type`, `description`, `laravel`, `framework` (+288 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **80 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **81 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Product` connect `Product` to `Search.php`, `ProductUrlHelper`, `MetaTag`, `ApiResponse`, `MetaTemplateProduct`, `ProductController.php`, `SitemapController.php`, `ImageService`, `ProductSchemaService`, `.edit`, `2026_03_10_120000_add_slug_to_products_table.php`, `ProductController`, `Review`, `2026_03_14_110247_add_slug_to_products_table.php`?**
-  _High betweenness centrality (0.105) - this node is a cross-community bridge._
-- **Why does `Controller` connect `Controller` to `Illuminate\Http\Request`, `MetaTag`, `PasswordResetLinkController.php`, `Manufacturer`, `ApiResponse`, `ProductController.php`, `SitemapController.php`, `FeedbackMail`, `RouteServiceProvider`, `Product`, `ProductController`, `Illuminate\Http\RedirectResponse`, `Illuminate\View\View`, `Review`, `AdminMetaPages`?**
-  _High betweenness centrality (0.081) - this node is a cross-community bridge._
-- **Why does `User` connect `User` to `Illuminate\Http\Request`, `Controller`, `UserRequest`, `RouteServiceProvider`, `Illuminate\Foundation\Http\FormRequest`, `Review`?**
+- **Why does `Product` connect `Product` to `Search.php`, `ProductUrlHelper`, `MetaTag`, `Illuminate\Database\Eloquent\Builder`, `ApiResponse`, `MetaTemplateProduct`, `ProductController.php`, `SitemapController.php`, `ImageService`, `ProductSchemaService`, `.edit`, `2026_03_10_120000_add_slug_to_products_table.php`, `ProductController`, `Review`, `2026_03_14_110247_add_slug_to_products_table.php`?**
+  _High betweenness centrality (0.109) - this node is a cross-community bridge._
+- **Why does `Controller` connect `Controller` to `Illuminate\Http\Request`, `MetaTag`, `PasswordResetLinkController.php`, `Illuminate\Database\Eloquent\Builder`, `Manufacturer`, `ApiResponse`, `ProductController.php`, `SitemapController.php`, `FeedbackMail`, `RouteServiceProvider`, `Product`, `ProductController`, `Illuminate\Http\RedirectResponse`, `Illuminate\View\View`, `Review`, `AdminMetaPages`?**
+  _High betweenness centrality (0.079) - this node is a cross-community bridge._
+- **Why does `User` connect `User` to `Illuminate\Http\Request`, `Controller`, `UserRequest`, `Illuminate\Database\Eloquent\Builder`, `RouteServiceProvider`, `Illuminate\Foundation\Http\FormRequest`?**
   _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **What connects `name`, `type`, `description` to the rest of the system?**
-  _290 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _293 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Illuminate\Http\Request` be split into smaller, more focused modules?**
   _Cohesion score 0.11231884057971014 - nodes in this community are weakly interconnected._
 - **Should `MetaTag` be split into smaller, more focused modules?**
-  _Cohesion score 0.050436953807740326 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05005107252298264 - nodes in this community are weakly interconnected._
 - **Should `User` be split into smaller, more focused modules?**
   _Cohesion score 0.058469945355191254 - nodes in this community are weakly interconnected._

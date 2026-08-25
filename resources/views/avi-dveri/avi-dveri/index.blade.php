@@ -185,6 +185,7 @@
                                             <span class="pro-price-2">
                                                 {{ $product->price }} {{ $product->currency }}
                                             </span>
+                                            @include('includes.avi-dveri.product_rating_stars', ['product' => $product, 'centered' => true])
                                         </div>
                                         <div class="product-action clearfix">
                                             <button class="button-one submit-btn-4 open_popup_application" type="submit"

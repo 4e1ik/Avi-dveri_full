@@ -13,6 +13,7 @@
                             <a @include('includes.avi-dveri.product_route')>{{ $product->title }}</a>
                         </div>
                         <span class="pro-price-2">от {{ $product->price }} {{ $product->currency }}</span>
+                        @include('includes.avi-dveri.product_rating_stars', ['product' => $product, 'centered' => true])
                     </div>
 
                     <!-- ===== КНОПКА "ОСТАВИТЬ ЗАЯВКУ" ===== -->

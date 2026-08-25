@@ -4,6 +4,28 @@
         margin: -4px 0 0;
         padding: 0;
         font-family: "Lato", sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .single-pro-area .product-availability-line::after {
+        content: '';
+        display: block;
+        align-self: stretch;
+        width: 100%;
+        border-top: 1px solid #aaaaaa;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .single-pro-area .product-availability-line .product-rating-stars {
+        margin: 8px 0 0;
+    }
+
+    .single-pro-area .product-availability-line .review-item__star {
+        font-size: 22px;
+        line-height: 1;
     }
 
     .product-info .product-availability-value {
@@ -56,5 +78,19 @@
 
     .product-details li span.product-availability--on-order {
         color: #e09797;
+    }
+
+    .product-rating-stars {
+        margin: 4px 0 8px;
+        min-height: 22px;
+    }
+
+    .product-rating-stars .review-item__star {
+        font-size: 18px;
+        line-height: 1;
+    }
+
+    .product-rating-stars--center {
+        justify-content: center;
     }
 </style>

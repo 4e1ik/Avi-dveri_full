@@ -224,6 +224,20 @@ document.addEventListener('DOMContentLoaded', function () {
         return pages;
     }
 
+    function renderRatingStars(ratingAvg, centered) {
+        const hasRating = ratingAvg !== null && ratingAvg !== undefined && ratingAvg !== '';
+        const rounded = hasRating ? Math.round(Number(ratingAvg)) : 0;
+        const filled = Number.isNaN(rounded) ? 0 : rounded;
+
+        let starsHtml = '';
+        for (let i = 1; i <= 5; i++) {
+            starsHtml += '<span class="review-item__star ' + (i <= filled ? 'active' : '') + '">★</span>';
+        }
+
+        const centerClass = centered ? ' product-rating-stars--center' : '';
+        return '<div class="review-item__rating product-rating-stars' + centerClass + '">' + starsHtml + '</div>';
+    }
+
     function renderProducts(products) {
         if (!products || products.length === 0) {
             return '<div class="col-12 text-center"><p>Товары не найдены</p></div>';
@@ -244,6 +258,7 @@ document.addEventListener('DOMContentLoaded', function () {
                                     <a href="${product.url || '#'}">${product.title || 'Без названия'}</a>
                                 </div>
                                 <span class="pro-price-2">от ${product.price || 0} ${product.currency || 'BYN'}</span>
+                                ${renderRatingStars(product.rating_avg, true)}
                             </div>
                             <div class="product-action clearfix">
                                 <button class="button-one submit-btn-4 open_popup_application" type="button"

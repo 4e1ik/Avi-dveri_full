@@ -55,10 +55,11 @@
                             <div class="fix option1 mb-15">
                                 <span class="pro-price"></span><span class="pro-price"> {{ $product->currency }}</span>
                             </div>
-                            <p class="product-availability-line mb-20">
+                            <div class="product-availability-line">
                                 <span
                                     class="product-availability-value {{ $product->availability ? 'product-availability--in-stock' : 'product-availability--on-order' }}">{{ $product->availability ? 'В наличии' : 'Под заказ' }}</span>
-                            </p>
+                                @include('includes.avi-dveri.product_rating_stars', ['product' => $product])
+                            </div>
                             @if ($product->manufacturer)
                                 <div class="size-filter single-pro-size mb-35 clearfix">
                                     <ul>
@@ -503,6 +504,7 @@
                                                     </div>
                                                     <span class="pro-price-2">{{ $item->price }}
                                                         {{ $item->currency }}</span>
+                                                    @include('includes.avi-dveri.product_rating_stars', ['product' => $item, 'centered' => true])
                                                 </div>
 
                                                 <div class="product-action clearfix">
