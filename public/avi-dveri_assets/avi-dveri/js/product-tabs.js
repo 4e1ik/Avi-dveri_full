@@ -213,17 +213,32 @@ document.addEventListener('DOMContentLoaded', function () {
                 submitBtn.textContent = 'Отправка...';
             }
 
-            const formData = new FormData(reviewForm);
+            function enableSubmitBtn() {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Отправить отзыв';
+                }
+            }
 
-            fetch(reviewForm.action, {
-                method: 'POST',
-                headers: {
-                    'X-Requested-With': 'XMLHttpRequest',
-                    'Accept': 'application/json',
-                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content
-                },
-                body: formData,
-            })
+            function showRecaptchaError() {
+                showReviewErrors({
+                    'g-recaptcha-response': ['Подтвердите, что вы не робот.']
+                }, reviewForm);
+                enableSubmitBtn();
+            }
+
+            function sendReview() {
+                const formData = new FormData(reviewForm);
+
+                fetch(reviewForm.action, {
+                    method: 'POST',
+                    headers: {
+                        'X-Requested-With': 'XMLHttpRequest',
+                        'Accept': 'application/json',
+                        'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content
+                    },
+                    body: formData,
+                })
             .then(function (response) {
                 return response.json().then(function (data) {
                     return { ok: response.ok, data: data, status: response.status };
@@ -240,10 +255,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
                     }
                     
-                    if (submitBtn) {
-                        submitBtn.disabled = false;
-                        submitBtn.textContent = 'Отправить отзыв';
-                    }
+                    enableSubmitBtn();
                     return;
                 }
 
@@ -255,10 +267,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     errorDiv.textContent = result.data.message || 'Произошла ошибка. Попробуйте еще раз.';
                     reviewForm.prepend(errorDiv);
                     
-                    if (submitBtn) {
-                        submitBtn.disabled = false;
-                        submitBtn.textContent = 'Отправить отзыв';
-                    }
+                    enableSubmitBtn();
                     return;
                 }
 
@@ -300,10 +309,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     showToast('Ваш отзыв успешно отправлен!');
                 }
 
-                if (submitBtn) {
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = 'Отправить отзыв';
-                }
+                enableSubmitBtn();
             })
             .catch(function (error) {
                 var errorDiv = document.createElement('div');
@@ -312,10 +318,33 @@ document.addEventListener('DOMContentLoaded', function () {
                 errorDiv.textContent = 'Произошла ошибка при отправке отзыва. Попробуйте еще раз.';
                 reviewForm.prepend(errorDiv);
                 
-                if (submitBtn) {
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = 'Отправить отзыв';
-                }
+                enableSubmitBtn();
+            });
+            }
+
+            const siteKey = reviewForm.getAttribute('data-recaptcha-site-key');
+            const recaptchaField = reviewForm.querySelector('[name="g-recaptcha-response"]');
+
+            if (typeof grecaptcha === 'undefined' || !siteKey) {
+                showRecaptchaError();
+                return;
+            }
+
+            grecaptcha.ready(function () {
+                grecaptcha.execute(siteKey, { action: 'submit_review' })
+                    .then(function (token) {
+                        if (!token) {
+                            showRecaptchaError();
+                            return;
+                        }
+                        if (recaptchaField) {
+                            recaptchaField.value = token;
+                        }
+                        sendReview();
+                    })
+                    .catch(function () {
+                        showRecaptchaError();
+                    });
             });
         });
     }

@@ -301,7 +301,8 @@
                                         @endif
 
                                         <form class="review-form" id="reviewForm" action="{{ route('reviews.store') }}"
-                                            method="post">
+                                            method="post"
+                                            data-recaptcha-site-key="{{ config('services.recaptcha.site_key') }}">
                                             @csrf
                                             <input type="hidden" name="product_id" value="{{ $product->id }}">
                                             <input type="hidden" name="form_type" value="review">
@@ -547,7 +548,7 @@
     </script>
     {{--    @endforeach --}}
     <!-- PRODUCT-AREA END -->
-    <script src="{{ asset('/avi-dveri_assets/avi-dveri/js/product-tabs.js') }}" defer></script>
+    <script src="{{ asset('/avi-dveri_assets/avi-dveri/js/product-tabs.js') }}?v=1.7" defer></script>
     <script type="application/ld+json">{!! json_encode($productSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
     <script type="application/ld+json">{!! json_encode($breadcrumbSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
 @endsection

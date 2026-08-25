@@ -444,6 +444,15 @@
             const root = form || document;
             root.querySelectorAll('.form_error').forEach(el => el.innerHTML = '');
         }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('form.mail_form').forEach(function (form) {
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    onClick(e);
+                });
+            });
+        });
     </script>
     <script src="{{ asset('/avi-dveri_assets/avi-dveri/js/vendor/jquery-3.6.0.min.js') }}" defer></script>
     <script src="{{ asset('/avi-dveri_assets/avi-dveri/js/vendor/jquery-migrate-3.3.2.min.js') }}" defer></script>
