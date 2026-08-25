@@ -6,11 +6,13 @@ use App\Http\Controllers\Controller;
 use App\Models\MetaTag;
 use App\Models\Product;
 use App\Repositories\ProductRepository;
+use App\Services\ProductSchemaService;
 
 class MainController extends Controller
 {
     public function __construct(
         public ProductRepository $productRepository,
+        public ProductSchemaService $productSchemaService,
     ){}
 
     function index()
@@ -69,10 +71,18 @@ class MainController extends Controller
 
     function show_product($head, $direction, Product $product)
     {
-        $product->loadMissing(['manufacturer', 'reviews' => fn ($q) => $q->visible()->latest()]);
+        $product->loadMissing([
+            'manufacturer',
+            'images',
+            'door',
+            'fitting',
+            'reviews' => fn ($q) => $q->visible(),
+        ]);
 
         $metaTitle = $product->meta_title;
         $metaDescription = $product->meta_description;
+        $productSchema = $this->productSchemaService->product($product);
+        $breadcrumbSchema = $this->productSchemaService->breadcrumbs($product);
 
         if ($product->category == 'door'){
             $colors = add_doors_colors();
@@ -88,7 +98,15 @@ class MainController extends Controller
             product:        $product,
         );
 
-        return view('avi-dveri.avi-dveri.product_page', compact('product', 'similarProducts', 'colors', 'metaTitle', 'metaDescription'));
+        return view('avi-dveri.avi-dveri.product_page', compact(
+            'product',
+            'similarProducts',
+            'colors',
+            'metaTitle',
+            'metaDescription',
+            'productSchema',
+            'breadcrumbSchema',
+        ));
     }
 
 }

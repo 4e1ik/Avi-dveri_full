@@ -546,4 +546,6 @@
     {{--    @endforeach --}}
     <!-- PRODUCT-AREA END -->
     <script src="{{ asset('/avi-dveri_assets/avi-dveri/js/product-tabs.js') }}" defer></script>
+    <script type="application/ld+json">{!! json_encode($productSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
+    <script type="application/ld+json">{!! json_encode($breadcrumbSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
 @endsection

@@ -38,6 +38,28 @@ class ReviewService
         return $review;
     }
 
+    public function setFakeHidden(bool $hidden): int
+    {
+        $query = Review::query()->where('fake', true);
+
+        $productIds = (clone $query)
+            ->where('reviewable_type', Product::class)
+            ->pluck('reviewable_id')
+            ->unique()
+            ->filter()
+            ->all();
+
+        $count = $query->update(['is_hidden' => $hidden]);
+
+        if ($productIds !== []) {
+            Product::query()
+                ->whereIn('id', $productIds)
+                ->each(fn (Product $product) => $this->recalculateRatingAvg($product));
+        }
+
+        return $count;
+    }
+
     public function recalculateFromReview(Review $review): void
     {
         $reviewable = $review->reviewable;
