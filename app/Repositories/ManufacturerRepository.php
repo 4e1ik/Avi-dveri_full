@@ -11,22 +11,20 @@ class ManufacturerRepository
     {
         return Manufacturer::where('active', 1)->whereIn('type', [$category, 'general'])->get();
     }
+
     public function create(
         string $name,
         string $slug,
         string $type,
         bool $active,
-    ): bool
-    {
+    ): Manufacturer {
         return DB::transaction(function () use ($name, $slug, $type, $active) {
-            Manufacturer::create([
+            return Manufacturer::create([
                 'name' => $name,
                 'slug' => $slug,
                 'type' => $type,
                 'active' => $active,
             ]);
-
-            return true;
         });
     }
 
@@ -35,18 +33,17 @@ class ManufacturerRepository
         string $slug,
         string $type,
         bool $active,
-        MAnufacturer $manufacturer
-    ): bool
-    {
+        Manufacturer $manufacturer
+    ): Manufacturer {
         return DB::transaction(function () use ($name, $slug, $type, $active, $manufacturer) {
             $manufacturer->update([
-                'name' =>   $name,
-                'slug' =>   $slug,
-                'type' =>   $type,
+                'name' => $name,
+                'slug' => $slug,
+                'type' => $type,
                 'active' => $active,
             ]);
 
-            return true;
+            return $manufacturer->refresh();
         });
     }
 

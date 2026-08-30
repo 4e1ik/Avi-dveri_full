@@ -16,7 +16,7 @@ class CreateManufacturerRequest extends FormRequest
         return [
             'name' => 'required|string|min:2|max:255|unique:manufacturers,name',
             'slug' => ['nullable', 'string', 'max:255', 'regex:/^[a-z0-9-]+$/', 'unique:manufacturers,slug'],
-            'type' => 'nullable|in:door,fitting',
+            'type' => 'nullable|in:door,fitting,general',
             'active' => 'boolean',
         ];
     }
@@ -28,7 +28,7 @@ class CreateManufacturerRequest extends FormRequest
             'name.unique' => 'Производитель с таким названием уже есть.',
             'slug.unique' => 'Такой slug уже занят.',
             'slug.regex' => 'Slug: только латиница в нижнем регистре, цифры и дефисы.',
-            'type.in' => 'Некорректный тип (door / fitting или пусто).',
+            'type.in' => 'Некорректный тип (door / fitting / general или пусто).',
         ];
     }
 }
