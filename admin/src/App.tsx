@@ -5,7 +5,7 @@ function App() {
     const [error, setError] = useState(null)
 
     useEffect(() => {
-        fetch('https://avi-dveri.local/api/ping')   // <-- полный URL
+        fetch('http://avi-dveri.local/api/ping')   // <-- полный URL
             .then((r) => {
                 if (!r.ok) throw new Error('Network response was not ok')
                 return r.json()
