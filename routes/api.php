@@ -25,9 +25,6 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 Route::post('/filter', [FilterController::class, 'filter']);
 Route::post('/filter/v2', [FilterController::class, 'filterV2']);
 Route::post('/manufacturers', [ManufacturerController::class, 'manufacturers']);
-Route::get('/ping', function () {
-    return response()->json(['ok' => true, 'from' => 'laravel']);
-});
 
 Route::prefix('admin')->group(function () {
     Route::get('/products/entrance-doors', [AdminProductController::class, 'entranceDoors']);
@@ -39,4 +36,8 @@ Route::prefix('admin')->group(function () {
     Route::get('/manufacturers/{manufacturer}', [AdminManufacturerController::class, 'show']);
     Route::put('/manufacturers/{manufacturer}', [AdminManufacturerController::class, 'update']);
     Route::delete('/manufacturers/{manufacturer}', [AdminManufacturerController::class, 'destroy']);
+});
+
+Route::get('/ping', function () {
+    return response()->json(['ok' => true, 'from' => 'laravel']);
 });
