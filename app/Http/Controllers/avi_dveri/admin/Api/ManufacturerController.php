@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Http\Controllers\Api;
+namespace App\Http\Controllers\avi_dveri\admin\Api;
 
 use App\DTO\Manufacturer\CreateManufacturerDTO;
 use App\DTO\Manufacturer\UpdateManufacturerDTO;

@@ -170,7 +170,7 @@
 3. `MetaTag` - 37 edges
 4. `User` - 35 edges
 5. `Tag` - 31 edges
-6. `ProductService` - 29 edges
+6. `AdminProductService` - 29 edges
 7. `Manufacturer` - 26 edges
 8. `FilterRequest` - 25 edges
 9. `DoorController` - 24 edges
@@ -477,9 +477,9 @@ Nodes (4): Monolog\Handler\NullHandler, Monolog\Handler\StreamHandler, Monolog\H
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Product` connect `Product` to `Search.php`, `ProductUrlHelper`, `MetaTag`, `ApiResponse`, `MetaTemplateProduct`, `ProductController.php`, `SitemapController.php`, `ImageService`, `ProductSchemaService`, `.edit`, `2026_03_10_120000_add_slug_to_products_table.php`, `ProductController`, `Review`, `2026_03_14_110247_add_slug_to_products_table.php`?**
+- **Why does `Product` connect `Product` to `Search.php`, `ProductUrlHelper`, `MetaTag`, `ApiResponse`, `MetaTemplateProduct`, `AdminProductController.php`, `SitemapController.php`, `ImageService`, `ProductSchemaService`, `.edit`, `2026_03_10_120000_add_slug_to_products_table.php`, `AdminProductController`, `Review`, `2026_03_14_110247_add_slug_to_products_table.php`?**
   _High betweenness centrality (0.105) - this node is a cross-community bridge._
-- **Why does `Controller` connect `Controller` to `Illuminate\Http\Request`, `MetaTag`, `PasswordResetLinkController.php`, `Manufacturer`, `ApiResponse`, `ProductController.php`, `SitemapController.php`, `FeedbackMail`, `RouteServiceProvider`, `Product`, `ProductController`, `Illuminate\Http\RedirectResponse`, `Illuminate\View\View`, `Review`, `AdminMetaPages`?**
+- **Why does `Controller` connect `Controller` to `Illuminate\Http\Request`, `MetaTag`, `PasswordResetLinkController.php`, `Manufacturer`, `ApiResponse`, `AdminProductController.php`, `SitemapController.php`, `FeedbackMail`, `RouteServiceProvider`, `Product`, `AdminProductController`, `Illuminate\Http\RedirectResponse`, `Illuminate\View\View`, `Review`, `AdminMetaPages`?**
   _High betweenness centrality (0.081) - this node is a cross-community bridge._
 - **Why does `User` connect `User` to `Illuminate\Http\Request`, `Controller`, `UserRequest`, `RouteServiceProvider`, `Illuminate\Foundation\Http\FormRequest`, `Review`?**
   _High betweenness centrality (0.040) - this node is a cross-community bridge._

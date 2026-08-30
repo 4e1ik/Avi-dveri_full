@@ -178,7 +178,7 @@
 4. `User` - 35 edges
 5. `Manufacturer` - 32 edges
 6. `Tag` - 31 edges
-7. `ProductService` - 29 edges
+7. `AdminProductService` - 29 edges
 8. `FilterRequest` - 25 edges
 9. `DoorController` - 24 edges
 10. `ProductRepository` - 24 edges
@@ -520,9 +520,9 @@ Nodes (3): Expanding the ESLint configuration, React Compiler, React + Vite
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Product` connect `Product` to `Search.php`, `ProductUrlHelper`, `ProductService`, `Manufacturer`, `Illuminate\Database\Eloquent\Builder`, `FilterController`, `MetaTemplateProduct`, `admin/ProductController.php`, `SitemapController.php`, `SlugGenerateHelper`, `ProductSchemaService`, `2026_03_10_120000_add_slug_to_products_table.php`, `ProductController`, `TagPageService`, `Review`, `MainController`, `2026_03_14_110247_add_slug_to_products_table.php`?**
+- **Why does `Product` connect `Product` to `Search.php`, `ProductUrlHelper`, `AdminProductService`, `Manufacturer`, `Illuminate\Database\Eloquent\Builder`, `FilterController`, `MetaTemplateProduct`, `admin/ProductController.php`, `SitemapController.php`, `SlugGenerateHelper`, `ProductSchemaService`, `2026_03_10_120000_add_slug_to_products_table.php`, `AdminProductController`, `TagPageService`, `Review`, `MainController`, `2026_03_14_110247_add_slug_to_products_table.php`?**
   _High betweenness centrality (0.115) - this node is a cross-community bridge._
-- **Why does `Controller` connect `Controller` to `Illuminate\Http\Request`, `ProductService`, `Manufacturer`, `Illuminate\Database\Eloquent\Builder`, `FilterController`, `SitemapController.php`, `PasswordController.php`, `Product`, `ProductController`, `Illuminate\Http\RedirectResponse`, `Illuminate\View\View`, `MetaTag`, `Review`, `MainController`, `Tag`, `NewPasswordController.php`, `RouteServiceProvider`, `admin/ProductController.php`, `routes/auth.php`, `MailController.php`?**
+- **Why does `Controller` connect `Controller` to `Illuminate\Http\Request`, `AdminProductService`, `Manufacturer`, `Illuminate\Database\Eloquent\Builder`, `FilterController`, `SitemapController.php`, `PasswordController.php`, `Product`, `AdminProductController`, `Illuminate\Http\RedirectResponse`, `Illuminate\View\View`, `MetaTag`, `Review`, `MainController`, `Tag`, `NewPasswordController.php`, `RouteServiceProvider`, `admin/ProductController.php`, `routes/auth.php`, `MailController.php`?**
   _High betweenness centrality (0.081) - this node is a cross-community bridge._
 - **Why does `User` connect `User` to `Controller`, `RouteServiceProvider`, `UserRequest`, `Illuminate\Database\Eloquent\Builder`, `routes/auth.php`, `Illuminate\Foundation\Http\FormRequest`?**
   _High betweenness centrality (0.034) - this node is a cross-community bridge._
