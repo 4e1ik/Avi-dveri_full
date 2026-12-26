@@ -1,3 +1,26 @@
+{{-- Условия самой страницы: catalog-filter.js отправляет их вместе с галочками --}}
+@php
+    $pageScope = [
+        'entrance_doors' => ['type' => 'entrance'],
+        'street_doors' => ['type' => 'entrance', 'function' => 'Улица'],
+        'apartment_doors' => ['type' => 'entrance', 'function' => 'Квартира'],
+        'thermal_break_doors' => ['type' => 'entrance', 'function' => 'Терморазрыв'],
+        'interior_doors' => ['type' => 'interior'],
+        'eco_veneer_doors' => ['type' => 'interior', 'material' => 'Экошпон'],
+        'polypropylene_doors' => ['type' => 'interior', 'material' => 'Полипропилен'],
+        'enamel_doors' => ['type' => 'interior', 'material' => 'Эмаль'],
+        'hidden_doors' => ['type' => 'interior', 'material' => 'Скрытые'],
+        'solid_doors' => ['type' => 'interior', 'material' => 'Массив'],
+        'eximer_doors' => ['type' => 'interior', 'material' => 'Эксимер'],
+        'flex_enamel_doors' => ['type' => 'interior', 'material' => 'Флекс эмаль'],
+        'solid_mdf_doors' => ['type' => 'interior', 'material' => 'Массив + МДФ'],
+        'mdf_doors' => ['type' => 'interior', 'material' => 'МДФ'],
+        'mdf_hdf_doors' => ['type' => 'interior', 'material' => 'МДФ+ХДФ'],
+        'economy_fittings' => ['function' => 'Эконом'],
+        'standard_fittings' => ['function' => 'Стандарт'],
+        'premium_fittings' => ['function' => 'Премиум'],
+    ][Route::currentRouteName()] ?? [];
+@endphp
 <aside class="widget widget-color mb-30 catalog-global-filter">
     <div class="widget-title">
         <span class="widget-sidebar-label">Фильтр</span>
@@ -5,7 +28,7 @@
     <form class="widget-info color-filter clearfix catalog-global-filter__form" id="filter-form" action="#" method="get"
           data-filter-api="{{ url('/api/filter') }}"
           data-filter-category="{{ $category === 'fitting' ? 'fitting' : 'door' }}"
-          @if($category === 'door' && isset($type) && $type !== '') data-filter-door-type="{{ $type }}" @endif>
+          data-filter-scope="{{ json_encode($pageScope) }}">
         <div class="catalog-global-filter__block catalog-global-filter__block--price">
             <h3 class="catalog-global-filter__subhead">Цена</h3>
             <ul class="catalog-global-filter__list" id="js-catalog-price-sort" role="radiogroup" aria-label="Сортировка по цене">
