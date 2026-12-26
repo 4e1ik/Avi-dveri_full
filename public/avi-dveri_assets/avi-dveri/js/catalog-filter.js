@@ -70,6 +70,12 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
 
+        // Условия раздела; выбранные пользователем галочки важнее
+        const scope = JSON.parse(filterForm.dataset.filterScope || '{}');
+        if (scope.type) params.type = scope.type;
+        if (scope.function) params.function ||= [scope.function];
+        if (scope.material) params.material ||= [scope.material];
+
         for (let key in params) {
             if (Array.isArray(params[key]) && params[key].length === 0) {
                 delete params[key];
